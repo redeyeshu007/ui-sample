@@ -1,0 +1,1731 @@
+{
+ "id": "RUN-001",
+ "circular_id": "CIR-2026-014",
+ "title": "Collateral-free Loans to Micro and Small Enterprises",
+ "issued_on": "2026-07-10",
+ "about": "A change in amount, with two scanned pages",
+ "playable_live": false,
+ "status": "succeeded",
+ "started_by": "analyst",
+ "started_at": "2026-07-14T10:22:00+05:30",
+ "page_count": 5,
+ "ocr_pages": 2,
+ "pdf": "pdf/CIR-2026-014.pdf",
+ "pdf_bytes": 226559,
+ "policy_id": "POL-MSME",
+ "policy_version": 3,
+ "pages": [
+  {
+   "page": 1,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-014/1.jpg",
+   "text": "SPECIMEN CIRCULAR  ·  CIR-2026-014\nCollateral-free Loans to Micro and Small Enterprises\nIssued on 10 July 2026\n1. Background\nThis circular reviews the terms on which banks lend to micro and small enterprises. It replaces the earlier instructions on the same subject.\n2. Loans without collateral\nA bank shall not accept collateral security for loans up to ₹20 lakh given to units in the micro and small enterprise sector."
+  },
+  {
+   "page": 2,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-014/2.jpg",
+   "text": "3. Discretion of the bank\nA bank may, on the basis of the good track record of a unit, raise the limit in paragraph 2 to ₹25 lakh with the approval of its competent authority."
+  },
+  {
+   "page": 3,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-014/3.jpg",
+   "text": "4. Acknowledgement of applications\nThe bank shall issue an acknowledgement with a unique number for every loan application, whether it is received on paper or online."
+  },
+  {
+   "page": 4,
+   "method": "ocr",
+   "confidence": 0.94,
+   "image": "pages/CIR-2026-014/4.jpg",
+   "text": "5. Time to decide\nLoan applications up to ₹5 lakh shall be decided within 14 working days of the receipt of a complete application.\n6. Display of documents\nEach branch shall display at a prominent place the list of documents needed for a loan application."
+  },
+  {
+   "page": 5,
+   "method": "ocr",
+   "confidence": 0.91,
+   "image": "pages/CIR-2026-014/5.jpg",
+   "text": "7. Prepayment\nNo prepayment charge shall be levied on floating rate loans given to micro and small enterprises.\n8. Effective date\nThese instructions come into force on 1 October 2026."
+  }
+ ],
+ "clauses": [
+  {
+   "number": "1",
+   "heading": "Background",
+   "text": "This circular reviews the terms on which banks lend to micro and small enterprises. It replaces the earlier instructions on the same subject.",
+   "page": 1
+  },
+  {
+   "number": "2",
+   "heading": "Loans without collateral",
+   "text": "A bank shall not accept collateral security for loans up to ₹20 lakh given to units in the micro and small enterprise sector.",
+   "page": 1
+  },
+  {
+   "number": "3",
+   "heading": "Discretion of the bank",
+   "text": "A bank may, on the basis of the good track record of a unit, raise the limit in paragraph 2 to ₹25 lakh with the approval of its competent authority.",
+   "page": 2
+  },
+  {
+   "number": "4",
+   "heading": "Acknowledgement of applications",
+   "text": "The bank shall issue an acknowledgement with a unique number for every loan application, whether it is received on paper or online.",
+   "page": 3
+  },
+  {
+   "number": "5",
+   "heading": "Time to decide",
+   "text": "Loan applications up to ₹5 lakh shall be decided within 14 working days of the receipt of a complete application.",
+   "page": 4
+  },
+  {
+   "number": "6",
+   "heading": "Display of documents",
+   "text": "Each branch shall display at a prominent place the list of documents needed for a loan application.",
+   "page": 4
+  },
+  {
+   "number": "7",
+   "heading": "Prepayment",
+   "text": "No prepayment charge shall be levied on floating rate loans given to micro and small enterprises.",
+   "page": 5
+  },
+  {
+   "number": "8",
+   "heading": "Effective date",
+   "text": "These instructions come into force on 1 October 2026.",
+   "page": 5
+  }
+ ],
+ "obligations": [
+  {
+   "id": "RUN-001-O1",
+   "title": "Collateral limit",
+   "requirement": "Do not take collateral for small enterprise loans up to ₹20 lakh",
+   "clause": "2",
+   "page": 1,
+   "quote": "A bank shall not accept collateral security for loans up to ₹20 lakh",
+   "char_start": 295,
+   "char_end": 363,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.4053,
+     "w": 0.746,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.4344,
+     "w": 0.061,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "₹20 lakh",
+    "policy": "₹10 lakh",
+    "rule": "₹10 lakh"
+   },
+   "policy_clause_id": "POL-MSME:4.2",
+   "rule_id": "RULE-MSE-COLLATERAL",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "different",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-001-C1",
+    "RUN-001-C2"
+   ]
+  },
+  {
+   "id": "RUN-001-O2",
+   "title": "Higher limit",
+   "requirement": "The limit may be raised to ₹25 lakh for units with a good record",
+   "clause": "3",
+   "page": 2,
+   "quote": "A bank may, on the basis of the good track record of a unit, raise the limit in paragraph 2 to ₹25 lakh",
+   "char_start": 26,
+   "char_end": 129,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.7211,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.5037,
+     "h": 0.0229
+    }
+   ],
+   "status": "disputed",
+   "result": "no_duty",
+   "values": {
+    "circular": null,
+    "policy": null,
+    "rule": null
+   },
+   "policy_clause_id": null,
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "not_compared",
+     "reason": "The Adjudicator ruled that this is not a duty"
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "The Adjudicator ruled that this is not a duty"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "The Adjudicator ruled that this is not a duty"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "not_a_duty"
+   },
+   "debate": {
+    "advocate": "Paragraph 3 changes the limit a bank works with. If a unit has a good record, the bank is expected to consider the higher figure, so the policy should carry it.",
+    "challenger": "The word is \"may\". The paragraph gives the bank a choice and needs its own approval. A bank that never uses it breaks nothing, so there is no duty to record.",
+    "ruling": "does_not_apply",
+    "confidence": 0.91,
+    "reason": "The paragraph gives a permission and not a duty. It is noted, and it is not compared."
+   },
+   "change_ids": []
+  },
+  {
+   "id": "RUN-001-O3",
+   "title": "Acknowledgement",
+   "requirement": "Give every loan application an acknowledgement with a unique number",
+   "clause": "4",
+   "page": 3,
+   "quote": "The bank shall issue an acknowledgement with a unique number for every loan application",
+   "char_start": 35,
+   "char_end": 122,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.685,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.4162,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "same",
+   "values": {
+    "circular": "Unique number for all",
+    "policy": "Unique number for all",
+    "rule": null
+   },
+   "policy_clause_id": "POL-MSME:4.4",
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-001-O4",
+   "title": "Decision time",
+   "requirement": "Decide complete applications up to ₹5 lakh within 14 working days",
+   "clause": "5",
+   "page": 4,
+   "quote": "Loan applications up to ₹5 lakh shall be decided within 14 working days",
+   "char_start": 18,
+   "char_end": 89,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.7073,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.1696,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "14 working days",
+    "policy": "21 working days",
+    "rule": "14 working days"
+   },
+   "policy_clause_id": "POL-MSME:4.3",
+   "rule_id": "RULE-MSE-DECISION-TIME",
+   "rule_version": 2,
+   "comparisons": {
+    "circular_policy": {
+     "result": "different",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "same",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "different",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-001-C3"
+   ]
+  },
+  {
+   "id": "RUN-001-O5",
+   "title": "Display of documents",
+   "requirement": "Show the list of required documents at every branch",
+   "clause": "6",
+   "page": 4,
+   "quote": "Each branch shall display at a prominent place the list of documents needed for a loan application.",
+   "char_start": 156,
+   "char_end": 255,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.267,
+     "w": 0.6923,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.2961,
+     "w": 0.5042,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "gap",
+   "values": {
+    "circular": "Display at every branch",
+    "policy": null,
+    "rule": null
+   },
+   "policy_clause_id": null,
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "not_compared",
+     "reason": "No policy clause covers this"
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No policy clause and no live rule cover this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-001-O6",
+   "title": "Prepayment charge",
+   "requirement": "Do not charge small enterprises for prepaying floating rate loans",
+   "clause": "7",
+   "page": 5,
+   "quote": "No prepayment charge shall be levied on floating rate loans",
+   "char_start": 14,
+   "char_end": 73,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.7273,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "No charge",
+    "policy": "No charge",
+    "rule": "2% charge"
+   },
+   "policy_clause_id": "POL-MSME:5.1",
+   "rule_id": "RULE-MSE-PREPAY",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "different",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-001-C4"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "obligation_id": "RUN-001-O5",
+   "title": "Display of documents",
+   "requirement": "Show the list of required documents at every branch",
+   "reason": "No policy clause and no live rule cover this duty"
+  }
+ ],
+ "changes": [
+  {
+   "target": "policy",
+   "obligation_id": "RUN-001-O1",
+   "title": "Update policy clause 4.2: Collateral limit",
+   "target_id": "POL-MSME:4.2",
+   "before": "₹10 lakh",
+   "after": "₹20 lakh",
+   "id": "RUN-001-C1",
+   "run_id": "RUN-001",
+   "reason": "The circular says \"A bank shall not accept collateral security for loans up to ₹20 lakh\".",
+   "proposed_condition": null,
+   "state": "approved"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-001-O1",
+   "title": "Update live rule: Collateral limit",
+   "target_id": "RULE-MSE-COLLATERAL",
+   "before": "₹10 lakh",
+   "after": "₹20 lakh",
+   "id": "RUN-001-C2",
+   "run_id": "RUN-001",
+   "reason": "The circular says \"A bank shall not accept collateral security for loans up to ₹20 lakh\".",
+   "proposed_condition": "segment is micro or small AND amount is at most ₹20,00,000 THEN collateral is not required",
+   "state": "approved"
+  },
+  {
+   "target": "policy",
+   "obligation_id": "RUN-001-O4",
+   "title": "Update policy clause 4.3: Decision time",
+   "target_id": "POL-MSME:4.3",
+   "before": "21 working days",
+   "after": "14 working days",
+   "id": "RUN-001-C3",
+   "run_id": "RUN-001",
+   "reason": "The circular says \"Loan applications up to ₹5 lakh shall be decided within 14 working days\".",
+   "proposed_condition": null,
+   "state": "approved"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-001-O6",
+   "title": "Update live rule: Prepayment charge",
+   "target_id": "RULE-MSE-PREPAY",
+   "before": "2% charge",
+   "after": "No charge",
+   "id": "RUN-001-C4",
+   "run_id": "RUN-001",
+   "reason": "The circular says \"No prepayment charge shall be levied on floating rate loans\".",
+   "proposed_condition": "loan is prepaid AND rate type is floating AND segment is micro or small THEN charge nothing",
+   "state": "approved"
+  }
+ ],
+ "counts": {
+  "obligations": 6,
+  "agreed": 5,
+  "disputed": 1,
+  "same": 1,
+  "different": 3,
+  "gaps": 1,
+  "no_duty": 1,
+  "differences": 6,
+  "changes": 4,
+  "pairs": {
+   "circular_policy": {
+    "same": 2,
+    "different": 2,
+    "not_compared": 2
+   },
+   "circular_rule": {
+    "same": 1,
+    "different": 2,
+    "not_compared": 3
+   },
+   "policy_rule": {
+    "same": 1,
+    "different": 2,
+    "not_compared": 3
+   }
+  }
+ },
+ "duration_s": 57,
+ "finished_at": "2026-07-14T10:22:57+05:30",
+ "events": [
+  {
+   "at_ms": 0,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "run_started",
+   "status": "started",
+   "message": "Analysis started",
+   "detail": {},
+   "seq": 1
+  },
+  {
+   "at_ms": 700,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "pages_total",
+   "status": "info",
+   "message": "5 pages to read",
+   "detail": {
+    "total": 5
+   },
+   "seq": 2
+  },
+  {
+   "at_ms": 1200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 1: reading the text directly",
+   "detail": {
+    "page": 1,
+    "method": "direct"
+   },
+   "seq": 3
+  },
+  {
+   "at_ms": 1412,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 1 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 0
+   },
+   "seq": 4
+  },
+  {
+   "at_ms": 1625,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 2 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 1
+   },
+   "seq": 5
+  },
+  {
+   "at_ms": 1837,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 3 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 2
+   },
+   "seq": 6
+  },
+  {
+   "at_ms": 2050,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 4 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 3
+   },
+   "seq": 7
+  },
+  {
+   "at_ms": 2262,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 5 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 4
+   },
+   "seq": 8
+  },
+  {
+   "at_ms": 2475,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 6 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 5
+   },
+   "seq": 9
+  },
+  {
+   "at_ms": 2687,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 7 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 6
+   },
+   "seq": 10
+  },
+  {
+   "at_ms": 2900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 1 read directly",
+   "detail": {
+    "page": 1,
+    "confidence": null
+   },
+   "seq": 11
+  },
+  {
+   "at_ms": 3200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 2: reading the text directly",
+   "detail": {
+    "page": 2,
+    "method": "direct"
+   },
+   "seq": 12
+  },
+  {
+   "at_ms": 3766,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 1 of 2 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 0
+   },
+   "seq": 13
+  },
+  {
+   "at_ms": 4333,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 2 of 2 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 1
+   },
+   "seq": 14
+  },
+  {
+   "at_ms": 4900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 2 read directly",
+   "detail": {
+    "page": 2,
+    "confidence": null
+   },
+   "seq": 15
+  },
+  {
+   "at_ms": 5200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 3: reading the text directly",
+   "detail": {
+    "page": 3,
+    "method": "direct"
+   },
+   "seq": 16
+  },
+  {
+   "at_ms": 5766,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 1 of 2 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 0
+   },
+   "seq": 17
+  },
+  {
+   "at_ms": 6333,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 2 of 2 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 1
+   },
+   "seq": 18
+  },
+  {
+   "at_ms": 6900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 3 read directly",
+   "detail": {
+    "page": 3,
+    "confidence": null
+   },
+   "seq": 19
+  },
+  {
+   "at_ms": 7200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 4: scanned, reading with OCR",
+   "detail": {
+    "page": 4,
+    "method": "ocr"
+   },
+   "seq": 20
+  },
+  {
+   "at_ms": 8060,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 1 of 4 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 0
+   },
+   "seq": 21
+  },
+  {
+   "at_ms": 8920,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 2 of 4 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 1
+   },
+   "seq": 22
+  },
+  {
+   "at_ms": 9780,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 3 of 4 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 2
+   },
+   "seq": 23
+  },
+  {
+   "at_ms": 10640,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 4 of 4 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 3
+   },
+   "seq": 24
+  },
+  {
+   "at_ms": 11500,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 4 read with OCR, confidence 0.94",
+   "detail": {
+    "page": 4,
+    "confidence": 0.94
+   },
+   "seq": 25
+  },
+  {
+   "at_ms": 11800,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 5: scanned, reading with OCR",
+   "detail": {
+    "page": 5,
+    "method": "ocr"
+   },
+   "seq": 26
+  },
+  {
+   "at_ms": 12660,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 1 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 0
+   },
+   "seq": 27
+  },
+  {
+   "at_ms": 13520,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 2 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 1
+   },
+   "seq": 28
+  },
+  {
+   "at_ms": 14380,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 3 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 2
+   },
+   "seq": 29
+  },
+  {
+   "at_ms": 15240,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 4 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 3
+   },
+   "seq": 30
+  },
+  {
+   "at_ms": 16100,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 5 read with OCR, confidence 0.91",
+   "detail": {
+    "page": 5,
+    "confidence": 0.91
+   },
+   "seq": 31
+  },
+  {
+   "at_ms": 16400,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "clauses_found",
+   "status": "done",
+   "message": "8 clauses found",
+   "detail": {
+    "clauses": 8
+   },
+   "seq": 32
+  },
+  {
+   "at_ms": 16900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "read_done",
+   "status": "done",
+   "message": "OCR complete",
+   "detail": {
+    "pages": 5,
+    "clauses": 8
+   },
+   "seq": 33
+  },
+  {
+   "at_ms": 18300,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Extractor started",
+   "detail": {},
+   "seq": 34
+  },
+  {
+   "at_ms": 18300,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Verifier started. It does not see the answer of the Extractor.",
+   "detail": {},
+   "seq": 35
+  },
+  {
+   "at_ms": 19600,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Collateral limit (clause 2)",
+   "detail": {
+    "obligation": "RUN-001-O1"
+   },
+   "seq": 36
+  },
+  {
+   "at_ms": 20250,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Collateral limit (clause 2)",
+   "detail": {
+    "obligation": "RUN-001-O1"
+   },
+   "seq": 37
+  },
+  {
+   "at_ms": 20900,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Higher limit (clause 3)",
+   "detail": {
+    "obligation": "RUN-001-O2"
+   },
+   "seq": 38
+  },
+  {
+   "at_ms": 21700,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Higher limit (clause 3)",
+   "detail": {
+    "obligation": "RUN-001-O2"
+   },
+   "seq": 39
+  },
+  {
+   "at_ms": 22200,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Acknowledgement (clause 4)",
+   "detail": {
+    "obligation": "RUN-001-O3"
+   },
+   "seq": 40
+  },
+  {
+   "at_ms": 23150,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Acknowledgement (clause 4)",
+   "detail": {
+    "obligation": "RUN-001-O3"
+   },
+   "seq": 41
+  },
+  {
+   "at_ms": 23500,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Decision time (clause 5)",
+   "detail": {
+    "obligation": "RUN-001-O4"
+   },
+   "seq": 42
+  },
+  {
+   "at_ms": 24600,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Decision time (clause 5)",
+   "detail": {
+    "obligation": "RUN-001-O4"
+   },
+   "seq": 43
+  },
+  {
+   "at_ms": 24800,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Display of documents (clause 6)",
+   "detail": {
+    "obligation": "RUN-001-O5"
+   },
+   "seq": 44
+  },
+  {
+   "at_ms": 26050,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Display of documents (clause 6)",
+   "detail": {
+    "obligation": "RUN-001-O5"
+   },
+   "seq": 45
+  },
+  {
+   "at_ms": 26100,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Prepayment charge (clause 7)",
+   "detail": {
+    "obligation": "RUN-001-O6"
+   },
+   "seq": 46
+  },
+  {
+   "at_ms": 26600,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Extractor finished with 6 items",
+   "detail": {
+    "count": 6
+   },
+   "seq": 47
+  },
+  {
+   "at_ms": 27500,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Prepayment charge (clause 7)",
+   "detail": {
+    "obligation": "RUN-001-O6"
+   },
+   "seq": 48
+  },
+  {
+   "at_ms": 28000,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Verifier finished with 6 items",
+   "detail": {
+    "count": 6
+   },
+   "seq": 49
+  },
+  {
+   "at_ms": 28800,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Checking every quote against the page",
+   "detail": {},
+   "seq": 50
+  },
+  {
+   "at_ms": 29180,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 1: Collateral limit",
+   "detail": {
+    "obligation": "RUN-001-O1"
+   },
+   "seq": 51
+  },
+  {
+   "at_ms": 29560,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 2: Higher limit",
+   "detail": {
+    "obligation": "RUN-001-O2"
+   },
+   "seq": 52
+  },
+  {
+   "at_ms": 29940,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 3: Acknowledgement",
+   "detail": {
+    "obligation": "RUN-001-O3"
+   },
+   "seq": 53
+  },
+  {
+   "at_ms": 30320,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 4: Decision time",
+   "detail": {
+    "obligation": "RUN-001-O4"
+   },
+   "seq": 54
+  },
+  {
+   "at_ms": 30700,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 4: Display of documents",
+   "detail": {
+    "obligation": "RUN-001-O5"
+   },
+   "seq": 55
+  },
+  {
+   "at_ms": 31080,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 5: Prepayment charge",
+   "detail": {
+    "obligation": "RUN-001-O6"
+   },
+   "seq": 56
+  },
+  {
+   "at_ms": 31780,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "readers_compared",
+   "status": "done",
+   "message": "5 agreed, 1 disputed",
+   "detail": {
+    "agreed": 5,
+    "disputed": 1
+   },
+   "seq": 57
+  },
+  {
+   "at_ms": 32880,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Advocate started",
+   "detail": {},
+   "seq": 58
+  },
+  {
+   "at_ms": 33180,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Arguing that it applies: Higher limit",
+   "detail": {
+    "obligation": "RUN-001-O2"
+   },
+   "seq": 59
+  },
+  {
+   "at_ms": 37080,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Argument ready: Higher limit",
+   "detail": {
+    "obligation": "RUN-001-O2"
+   },
+   "seq": 60
+  },
+  {
+   "at_ms": 37130,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Advocate finished",
+   "detail": {
+    "count": 1
+   },
+   "seq": 61
+  },
+  {
+   "at_ms": 37180,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Challenger started",
+   "detail": {},
+   "seq": 62
+  },
+  {
+   "at_ms": 37280,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Answering the Advocate: Higher limit",
+   "detail": {
+    "obligation": "RUN-001-O2"
+   },
+   "seq": 63
+  },
+  {
+   "at_ms": 41180,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Reply ready: Higher limit",
+   "detail": {
+    "obligation": "RUN-001-O2"
+   },
+   "seq": 64
+  },
+  {
+   "at_ms": 41230,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Adjudicator started",
+   "detail": {},
+   "seq": 65
+  },
+  {
+   "at_ms": 41230,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Challenger finished",
+   "detail": {
+    "count": 1
+   },
+   "seq": 66
+  },
+  {
+   "at_ms": 43080,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "ruling",
+   "status": "done",
+   "message": "Ruling: does not apply (Higher limit)",
+   "detail": {
+    "obligation": "RUN-001-O2"
+   },
+   "seq": 67
+  },
+  {
+   "at_ms": 43180,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Adjudicator finished",
+   "detail": {
+    "count": 1
+   },
+   "seq": 68
+  },
+  {
+   "at_ms": 44380,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Comparing circular, policy and live rule",
+   "detail": {},
+   "seq": 69
+  },
+  {
+   "at_ms": 44710,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Collateral limit, circular and policy: different",
+   "detail": {
+    "obligation": "RUN-001-O1",
+    "pair": "circular_policy",
+    "result": "different"
+   },
+   "seq": 70
+  },
+  {
+   "at_ms": 45040,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Collateral limit, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-001-O1",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 71
+  },
+  {
+   "at_ms": 45370,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Collateral limit, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-001-O1",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 72
+  },
+  {
+   "at_ms": 45700,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Higher limit, circular and policy: not compared",
+   "detail": {
+    "obligation": "RUN-001-O2",
+    "pair": "circular_policy",
+    "result": "not_compared"
+   },
+   "seq": 73
+  },
+  {
+   "at_ms": 46030,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Higher limit, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-001-O2",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 74
+  },
+  {
+   "at_ms": 46360,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Higher limit, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-001-O2",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 75
+  },
+  {
+   "at_ms": 46690,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Acknowledgement, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-001-O3",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 76
+  },
+  {
+   "at_ms": 47020,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Acknowledgement, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-001-O3",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 77
+  },
+  {
+   "at_ms": 47350,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Acknowledgement, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-001-O3",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 78
+  },
+  {
+   "at_ms": 47680,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Decision time, circular and policy: different",
+   "detail": {
+    "obligation": "RUN-001-O4",
+    "pair": "circular_policy",
+    "result": "different"
+   },
+   "seq": 79
+  },
+  {
+   "at_ms": 48010,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Decision time, circular and live rule: same",
+   "detail": {
+    "obligation": "RUN-001-O4",
+    "pair": "circular_rule",
+    "result": "same"
+   },
+   "seq": 80
+  },
+  {
+   "at_ms": 48340,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Decision time, policy and live rule: different",
+   "detail": {
+    "obligation": "RUN-001-O4",
+    "pair": "policy_rule",
+    "result": "different"
+   },
+   "seq": 81
+  },
+  {
+   "at_ms": 48670,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Display of documents, circular and policy: not compared",
+   "detail": {
+    "obligation": "RUN-001-O5",
+    "pair": "circular_policy",
+    "result": "not_compared"
+   },
+   "seq": 82
+  },
+  {
+   "at_ms": 49000,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Display of documents, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-001-O5",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 83
+  },
+  {
+   "at_ms": 49330,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Display of documents, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-001-O5",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 84
+  },
+  {
+   "at_ms": 49660,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Prepayment charge, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-001-O6",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 85
+  },
+  {
+   "at_ms": 49990,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Prepayment charge, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-001-O6",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 86
+  },
+  {
+   "at_ms": 50320,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Prepayment charge, policy and live rule: different",
+   "detail": {
+    "obligation": "RUN-001-O6",
+    "pair": "policy_rule",
+    "result": "different"
+   },
+   "seq": 87
+  },
+  {
+   "at_ms": 50820,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "6 differences found",
+   "detail": {
+    "count": 6
+   },
+   "seq": 88
+  },
+  {
+   "at_ms": 51820,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Gap Analyst started",
+   "detail": {},
+   "seq": 89
+  },
+  {
+   "at_ms": 52520,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "gap_found",
+   "status": "warning",
+   "message": "Gap: Display of documents has no policy and no rule",
+   "detail": {
+    "obligation": "RUN-001-O5"
+   },
+   "seq": 90
+  },
+  {
+   "at_ms": 53220,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update policy clause 4.2: Collateral limit",
+   "detail": {
+    "change": "RUN-001-C1"
+   },
+   "seq": 91
+  },
+  {
+   "at_ms": 53920,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Collateral limit",
+   "detail": {
+    "change": "RUN-001-C2"
+   },
+   "seq": 92
+  },
+  {
+   "at_ms": 54620,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update policy clause 4.3: Decision time",
+   "detail": {
+    "change": "RUN-001-C3"
+   },
+   "seq": 93
+  },
+  {
+   "at_ms": 55320,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Prepayment charge",
+   "detail": {
+    "change": "RUN-001-C4"
+   },
+   "seq": 94
+  },
+  {
+   "at_ms": 55920,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "4 changes suggested, 1 gaps noted",
+   "detail": {
+    "changes": 4,
+    "gaps": 1
+   },
+   "seq": 95
+  },
+  {
+   "at_ms": 56720,
+   "stage": "done",
+   "agent": "C6",
+   "kind": "run_done",
+   "status": "done",
+   "message": "Analysis complete. The record is sealed.",
+   "detail": {},
+   "seq": 96
+  }
+ ]
+}

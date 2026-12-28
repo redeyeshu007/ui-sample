@@ -1,0 +1,352 @@
+[
+ {
+  "id": "RULE-MSE-COLLATERAL",
+  "name": "Collateral-free limit for small enterprises",
+  "live_version": 2,
+  "versions": [
+   {
+    "version": 1,
+    "status": "replaced",
+    "condition": "segment is micro or small AND amount is at most ₹10,00,000 THEN collateral is not required",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   },
+   {
+    "version": 2,
+    "status": "live",
+    "condition": "segment is micro or small AND amount is at most ₹20,00,000 THEN collateral is not required",
+    "from_change": "RUN-001-C2",
+    "created_at": "2026-07-17T09:30:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-MSE-DECISION-TIME",
+  "name": "Decision time for small loans",
+  "live_version": 2,
+  "versions": [
+   {
+    "version": 2,
+    "status": "live",
+    "condition": "amount is at most ₹5,00,000 THEN decide within 14 working days",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-MSE-PREPAY",
+  "name": "Prepayment charge for small enterprises",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "loan is prepaid AND rate type is floating THEN charge 2% of the amount prepaid",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   },
+   {
+    "version": 2,
+    "status": "rollout",
+    "condition": "loan is prepaid AND rate type is floating AND segment is micro or small THEN charge nothing",
+    "from_change": "RUN-001-C4",
+    "created_at": "2026-07-17T09:50:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-PENAL-METHOD",
+  "name": "How a breach is charged",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "loan terms are breached THEN add 2% to the interest rate",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   },
+   {
+    "version": 2,
+    "status": "awaiting_signatures",
+    "condition": "loan terms are breached THEN apply a separate penal charge and keep the interest rate",
+    "from_change": "RUN-002-C1",
+    "created_at": "2026-08-26T10:15:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-PENAL-CAPITAL",
+  "name": "Penal charges are not capitalised",
+  "live_version": 2,
+  "versions": [
+   {
+    "version": 2,
+    "status": "live",
+    "condition": "charge type is penal THEN do not add to principal",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-PENAL-REMINDER",
+  "name": "Reminder message for a breach",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "reminder is sent THEN use the template without charge details",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   },
+   {
+    "version": 2,
+    "status": "awaiting_signatures",
+    "condition": "reminder is sent THEN use the template that states the penal charges",
+    "from_change": "RUN-002-C3",
+    "created_at": "2026-08-26T10:40:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-KYC-HIGH",
+  "name": "Update period, high risk",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "risk is high THEN update every 2 years",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-KYC-MEDIUM",
+  "name": "Update period, medium risk",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "risk is medium THEN update every 10 years",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   },
+   {
+    "version": 2,
+    "status": "awaiting_signatures",
+    "condition": "risk is medium THEN update every 8 years",
+    "from_change": "RUN-003-C1",
+    "created_at": "2026-09-24T11:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-KYC-LOW",
+  "name": "Update period, low risk",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "risk is low THEN update every 10 years",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-KYC-NOTICE",
+  "name": "Notices before the due date",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "update is due THEN send 2 notices before the date",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   },
+   {
+    "version": 2,
+    "status": "awaiting_signatures",
+    "condition": "update is due THEN send 3 notices before the date",
+    "from_change": "RUN-003-C4",
+    "created_at": "2026-09-24T11:20:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-KYC-RESTRICT",
+  "name": "Restriction when records are overdue",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "due date has passed THEN restrict the account at once",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-DL-DISBURSE",
+  "name": "Where loan money may be paid",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "loan is digital THEN pay only to the account of the borrower",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-DL-COOLING",
+  "name": "Cooling-off period",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "loan is digital THEN allow exit within 1 day",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-DL-LIMIT",
+  "name": "Credit limit increase",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "repayment score is above 750 THEN raise the credit limit automatically",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-DL-COMPLAINT",
+  "name": "Time to resolve a complaint",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "complaint is about a digital loan THEN resolve within 45 days",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-SB-NOTICE",
+  "name": "Notice of low balance",
+  "live_version": 2,
+  "versions": [
+   {
+    "version": 2,
+    "status": "live",
+    "condition": "balance is below the minimum THEN send a notice",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-SB-GRACE",
+  "name": "Time to restore the balance",
+  "live_version": 2,
+  "versions": [
+   {
+    "version": 2,
+    "status": "live",
+    "condition": "notice was sent less than 1 month ago THEN do not charge",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-SB-CHARGE",
+  "name": "Charge for low balance",
+  "live_version": 2,
+  "versions": [
+   {
+    "version": 2,
+    "status": "live",
+    "condition": "balance stays low THEN charge a fixed percentage of the shortfall",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-SB-NEGATIVE",
+  "name": "No negative balance from charges",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "charge would make the balance negative THEN limit the charge to the balance",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-PAY-ATM",
+  "name": "Return of failed cash withdrawals",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "cash withdrawal failed AND account was debited THEN return the money within 7 days",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-PAY-INSTANT",
+  "name": "Return of failed instant transfers",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "instant transfer failed THEN return the money by the next day",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "RULE-PAY-AMOUNT",
+  "name": "Compensation for each day of delay",
+  "live_version": 1,
+  "versions": [
+   {
+    "version": 1,
+    "status": "live",
+    "condition": "return is late THEN pay ₹50 for each day, after a claim is made",
+    "from_change": null,
+    "created_at": "2026-04-01T09:00:00+05:30"
+   }
+  ]
+ }
+]

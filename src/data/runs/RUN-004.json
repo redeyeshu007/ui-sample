@@ -1,0 +1,2135 @@
+{
+ "id": "RUN-004",
+ "circular_id": "CIR-2026-033",
+ "title": "Digital Lending: Disclosure and Borrower Protection",
+ "issued_on": "2026-10-22",
+ "about": "A new subject, with three duties that no policy or rule covers",
+ "playable_live": false,
+ "status": "succeeded",
+ "started_by": "analyst",
+ "started_at": "2026-10-27T16:12:00+05:30",
+ "page_count": 7,
+ "ocr_pages": 1,
+ "pdf": "pdf/CIR-2026-033.pdf",
+ "pdf_bytes": 138425,
+ "policy_id": "POL-DIGITAL",
+ "policy_version": 1,
+ "pages": [
+  {
+   "page": 1,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-033/1.jpg",
+   "text": "SPECIMEN CIRCULAR  ·  CIR-2026-033\nDigital Lending: Disclosure and Borrower Protection\nIssued on 22 October 2026\n1. Application\nThis circular applies to every loan that is offered, approved or serviced mainly through a digital channel."
+  },
+  {
+   "page": 2,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-033/2.jpg",
+   "text": "2. Key facts before signing\nThe bank shall give the borrower a key fact statement in a standard form before the loan contract is signed.\n3. Direct disbursal\nAll loan disbursals shall be made directly into the bank account of the borrower."
+  },
+  {
+   "page": 3,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-033/3.jpg",
+   "text": "4. Cooling-off period\nThe borrower shall be allowed to exit the loan during a cooling-off period of not less than three days by paying the principal and the proportionate cost."
+  },
+  {
+   "page": 4,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-033/4.jpg",
+   "text": "5. Credit limits\nThere shall be no automatic increase in the credit limit without the explicit consent of the borrower."
+  },
+  {
+   "page": 5,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-033/5.jpg",
+   "text": "6. Grievance officer\nThe bank shall name a nodal grievance officer for digital lending complaints and publish the contact details.\n7. Time to resolve complaints\nA complaint about digital lending shall be resolved within 30 days of its receipt."
+  },
+  {
+   "page": 6,
+   "method": "ocr",
+   "confidence": 0.9,
+   "image": "pages/CIR-2026-033/6.jpg",
+   "text": "8. Collection of data\nData shall be collected by lending apps only when needed, with an audit trail and the prior consent of the borrower."
+  },
+  {
+   "page": 7,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-033/7.jpg",
+   "text": "9. Location of data\nAll customer data shall be stored in servers located within India."
+  }
+ ],
+ "clauses": [
+  {
+   "number": "1",
+   "heading": "Application",
+   "text": "This circular applies to every loan that is offered, approved or serviced mainly through a digital channel.",
+   "page": 1
+  },
+  {
+   "number": "2",
+   "heading": "Key facts before signing",
+   "text": "The bank shall give the borrower a key fact statement in a standard form before the loan contract is signed.",
+   "page": 2
+  },
+  {
+   "number": "3",
+   "heading": "Direct disbursal",
+   "text": "All loan disbursals shall be made directly into the bank account of the borrower.",
+   "page": 2
+  },
+  {
+   "number": "4",
+   "heading": "Cooling-off period",
+   "text": "The borrower shall be allowed to exit the loan during a cooling-off period of not less than three days by paying the principal and the proportionate cost.",
+   "page": 3
+  },
+  {
+   "number": "5",
+   "heading": "Credit limits",
+   "text": "There shall be no automatic increase in the credit limit without the explicit consent of the borrower.",
+   "page": 4
+  },
+  {
+   "number": "6",
+   "heading": "Grievance officer",
+   "text": "The bank shall name a nodal grievance officer for digital lending complaints and publish the contact details.",
+   "page": 5
+  },
+  {
+   "number": "7",
+   "heading": "Time to resolve complaints",
+   "text": "A complaint about digital lending shall be resolved within 30 days of its receipt.",
+   "page": 5
+  },
+  {
+   "number": "8",
+   "heading": "Collection of data",
+   "text": "Data shall be collected by lending apps only when needed, with an audit trail and the prior consent of the borrower.",
+   "page": 6
+  },
+  {
+   "number": "9",
+   "heading": "Location of data",
+   "text": "All customer data shall be stored in servers located within India.",
+   "page": 7
+  }
+ ],
+ "obligations": [
+  {
+   "id": "RUN-004-O1",
+   "title": "Key fact statement",
+   "requirement": "Give a key fact statement before the contract is signed",
+   "clause": "2",
+   "page": 2,
+   "quote": "The bank shall give the borrower a key fact statement in a standard form before the loan contract is signed.",
+   "char_start": 28,
+   "char_end": 136,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.7088,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.5972,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "gap",
+   "values": {
+    "circular": "Before signing",
+    "policy": null,
+    "rule": null
+   },
+   "policy_clause_id": null,
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "not_compared",
+     "reason": "No policy clause covers this"
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No policy clause and no live rule cover this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-004-O2",
+   "title": "Direct disbursal",
+   "requirement": "Pay loan money only into the account of the borrower",
+   "clause": "3",
+   "page": 2,
+   "quote": "All loan disbursals shall be made directly into the bank account of the borrower.",
+   "char_start": 157,
+   "char_end": 238,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.267,
+     "w": 0.6673,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.2961,
+     "w": 0.3069,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "same",
+   "values": {
+    "circular": "Account of the borrower",
+    "policy": "Account of the borrower",
+    "rule": "Account of the borrower"
+   },
+   "policy_clause_id": "POL-DIGITAL:3.1",
+   "rule_id": "RULE-DL-DISBURSE",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "same",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-004-O3",
+   "title": "Cooling-off period",
+   "requirement": "Allow exit for at least three days",
+   "clause": "4",
+   "page": 3,
+   "quote": "a cooling-off period of not less than three days",
+   "char_start": 76,
+   "char_end": 124,
+   "quote_boxes": [
+    {
+     "x": 0.7776,
+     "y": 0.1402,
+     "w": 0.0241,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.5449,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "3 days",
+    "policy": "1 day",
+    "rule": "1 day"
+   },
+   "policy_clause_id": "POL-DIGITAL:3.2",
+   "rule_id": "RULE-DL-COOLING",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "different",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-004-C1",
+    "RUN-004-C2"
+   ]
+  },
+  {
+   "id": "RUN-004-O4",
+   "title": "Credit limit increase",
+   "requirement": "Do not raise a credit limit without explicit consent",
+   "clause": "5",
+   "page": 4,
+   "quote": "There shall be no automatic increase in the credit limit without the explicit consent of the borrower.",
+   "char_start": 17,
+   "char_end": 119,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.6683,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.5452,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "Consent needed",
+    "policy": "Consent needed",
+    "rule": "Raised automatically"
+   },
+   "policy_clause_id": "POL-DIGITAL:3.4",
+   "rule_id": "RULE-DL-LIMIT",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "different",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-004-C3"
+   ]
+  },
+  {
+   "id": "RUN-004-O5",
+   "title": "Grievance officer",
+   "requirement": "Name a grievance officer for digital lending",
+   "clause": "6",
+   "page": 5,
+   "quote": "The bank shall name a nodal grievance officer for digital lending complaints",
+   "char_start": 21,
+   "char_end": 97,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.6875,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.2375,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "gap",
+   "values": {
+    "circular": "Named and published",
+    "policy": null,
+    "rule": null
+   },
+   "policy_clause_id": null,
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "not_compared",
+     "reason": "No policy clause covers this"
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No policy clause and no live rule cover this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-004-O6",
+   "title": "Complaint time",
+   "requirement": "Resolve digital lending complaints within 30 days",
+   "clause": "7",
+   "page": 5,
+   "quote": "shall be resolved within 30 days of its receipt",
+   "char_start": 195,
+   "char_end": 242,
+   "quote_boxes": [
+    {
+     "x": 0.539,
+     "y": 0.267,
+     "w": 0.3314,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.2961,
+     "w": 0.2232,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "30 days",
+    "policy": "30 days",
+    "rule": "45 days"
+   },
+   "policy_clause_id": "POL-DIGITAL:4.1",
+   "rule_id": "RULE-DL-COMPLAINT",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "different",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-004-C4"
+   ]
+  },
+  {
+   "id": "RUN-004-O7",
+   "title": "Data collection",
+   "requirement": "Collect data only when needed, with consent and an audit trail",
+   "clause": "8",
+   "page": 6,
+   "quote": "Data shall be collected by lending apps only when needed, with an audit trail and the prior consent of the borrower.",
+   "char_start": 22,
+   "char_end": 138,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.71,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.6926,
+     "h": 0.0229
+    }
+   ],
+   "status": "disputed",
+   "result": "gap",
+   "values": {
+    "circular": "Need, consent, audit trail",
+    "policy": null,
+    "rule": null
+   },
+   "policy_clause_id": null,
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "not_compared",
+     "reason": "No policy clause covers this"
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No policy clause and no live rule cover this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "not_a_duty"
+   },
+   "debate": {
+    "advocate": "The bank answers for the apps that lend on its behalf, so the duty reaches the bank.",
+    "challenger": "The sentence speaks about lending apps. An app run by another company is outside the systems of the bank.",
+    "ruling": "applies",
+    "confidence": 0.88,
+    "reason": "The circular applies to every loan serviced through a digital channel. The bank must make sure its apps follow this."
+   },
+   "change_ids": []
+  },
+  {
+   "id": "RUN-004-O8",
+   "title": "Data location",
+   "requirement": "Keep customer data on servers in India",
+   "clause": "9",
+   "page": 7,
+   "quote": "All customer data shall be stored in servers located within India.",
+   "char_start": 20,
+   "char_end": 86,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.7075,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.0786,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "same",
+   "values": {
+    "circular": "In India",
+    "policy": "In India",
+    "rule": null
+   },
+   "policy_clause_id": "POL-DIGITAL:4.3",
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  }
+ ],
+ "gaps": [
+  {
+   "obligation_id": "RUN-004-O1",
+   "title": "Key fact statement",
+   "requirement": "Give a key fact statement before the contract is signed",
+   "reason": "No policy clause and no live rule cover this duty"
+  },
+  {
+   "obligation_id": "RUN-004-O5",
+   "title": "Grievance officer",
+   "requirement": "Name a grievance officer for digital lending",
+   "reason": "No policy clause and no live rule cover this duty"
+  },
+  {
+   "obligation_id": "RUN-004-O7",
+   "title": "Data collection",
+   "requirement": "Collect data only when needed, with consent and an audit trail",
+   "reason": "No policy clause and no live rule cover this duty"
+  }
+ ],
+ "changes": [
+  {
+   "target": "policy",
+   "obligation_id": "RUN-004-O3",
+   "title": "Update policy clause 3.2: Cooling-off period",
+   "target_id": "POL-DIGITAL:3.2",
+   "before": "1 day",
+   "after": "3 days",
+   "id": "RUN-004-C1",
+   "run_id": "RUN-004",
+   "reason": "The circular says \"a cooling-off period of not less than three days\".",
+   "proposed_condition": null,
+   "state": "pending"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-004-O3",
+   "title": "Update live rule: Cooling-off period",
+   "target_id": "RULE-DL-COOLING",
+   "before": "1 day",
+   "after": "3 days",
+   "id": "RUN-004-C2",
+   "run_id": "RUN-004",
+   "reason": "The circular says \"a cooling-off period of not less than three days\".",
+   "proposed_condition": "loan is digital THEN allow exit within 3 days",
+   "state": "approved"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-004-O4",
+   "title": "Update live rule: Credit limit increase",
+   "target_id": "RULE-DL-LIMIT",
+   "before": "Raised automatically",
+   "after": "Consent needed",
+   "id": "RUN-004-C3",
+   "run_id": "RUN-004",
+   "reason": "The circular says \"There shall be no automatic increase in the credit limit without the explicit consent of the borrower.\".",
+   "proposed_condition": "repayment score is above 750 AND borrower gave consent THEN raise the credit limit",
+   "state": "pending"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-004-O6",
+   "title": "Update live rule: Complaint time",
+   "target_id": "RULE-DL-COMPLAINT",
+   "before": "45 days",
+   "after": "30 days",
+   "id": "RUN-004-C4",
+   "run_id": "RUN-004",
+   "reason": "The circular says \"shall be resolved within 30 days of its receipt\".",
+   "proposed_condition": "complaint is about a digital loan THEN resolve within 30 days",
+   "state": "pending"
+  }
+ ],
+ "counts": {
+  "obligations": 8,
+  "agreed": 7,
+  "disputed": 1,
+  "same": 2,
+  "different": 3,
+  "gaps": 3,
+  "no_duty": 0,
+  "differences": 6,
+  "changes": 4,
+  "pairs": {
+   "circular_policy": {
+    "same": 4,
+    "different": 1,
+    "not_compared": 3
+   },
+   "circular_rule": {
+    "same": 1,
+    "different": 3,
+    "not_compared": 4
+   },
+   "policy_rule": {
+    "same": 2,
+    "different": 2,
+    "not_compared": 4
+   }
+  }
+ },
+ "duration_s": 65,
+ "finished_at": "2026-10-27T16:13:05+05:30",
+ "events": [
+  {
+   "at_ms": 0,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "run_started",
+   "status": "started",
+   "message": "Analysis started",
+   "detail": {},
+   "seq": 1
+  },
+  {
+   "at_ms": 700,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "pages_total",
+   "status": "info",
+   "message": "7 pages to read",
+   "detail": {
+    "total": 7
+   },
+   "seq": 2
+  },
+  {
+   "at_ms": 1200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 1: reading the text directly",
+   "detail": {
+    "page": 1,
+    "method": "direct"
+   },
+   "seq": 3
+  },
+  {
+   "at_ms": 1483,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 1 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 0
+   },
+   "seq": 4
+  },
+  {
+   "at_ms": 1766,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 2 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 1
+   },
+   "seq": 5
+  },
+  {
+   "at_ms": 2050,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 3 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 2
+   },
+   "seq": 6
+  },
+  {
+   "at_ms": 2333,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 4 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 3
+   },
+   "seq": 7
+  },
+  {
+   "at_ms": 2616,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 5 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 4
+   },
+   "seq": 8
+  },
+  {
+   "at_ms": 2900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 1 read directly",
+   "detail": {
+    "page": 1,
+    "confidence": null
+   },
+   "seq": 9
+  },
+  {
+   "at_ms": 3200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 2: reading the text directly",
+   "detail": {
+    "page": 2,
+    "method": "direct"
+   },
+   "seq": 10
+  },
+  {
+   "at_ms": 3540,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 1 of 4 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 0
+   },
+   "seq": 11
+  },
+  {
+   "at_ms": 3880,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 2 of 4 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 1
+   },
+   "seq": 12
+  },
+  {
+   "at_ms": 4220,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 3 of 4 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 2
+   },
+   "seq": 13
+  },
+  {
+   "at_ms": 4560,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 4 of 4 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 3
+   },
+   "seq": 14
+  },
+  {
+   "at_ms": 4900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 2 read directly",
+   "detail": {
+    "page": 2,
+    "confidence": null
+   },
+   "seq": 15
+  },
+  {
+   "at_ms": 5200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 3: reading the text directly",
+   "detail": {
+    "page": 3,
+    "method": "direct"
+   },
+   "seq": 16
+  },
+  {
+   "at_ms": 5766,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 1 of 2 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 0
+   },
+   "seq": 17
+  },
+  {
+   "at_ms": 6333,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 2 of 2 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 1
+   },
+   "seq": 18
+  },
+  {
+   "at_ms": 6900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 3 read directly",
+   "detail": {
+    "page": 3,
+    "confidence": null
+   },
+   "seq": 19
+  },
+  {
+   "at_ms": 7200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 4: reading the text directly",
+   "detail": {
+    "page": 4,
+    "method": "direct"
+   },
+   "seq": 20
+  },
+  {
+   "at_ms": 7766,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 1 of 2 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 0
+   },
+   "seq": 21
+  },
+  {
+   "at_ms": 8333,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 2 of 2 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 1
+   },
+   "seq": 22
+  },
+  {
+   "at_ms": 8900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 4 read directly",
+   "detail": {
+    "page": 4,
+    "confidence": null
+   },
+   "seq": 23
+  },
+  {
+   "at_ms": 9200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 5: reading the text directly",
+   "detail": {
+    "page": 5,
+    "method": "direct"
+   },
+   "seq": 24
+  },
+  {
+   "at_ms": 9540,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 1 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 0
+   },
+   "seq": 25
+  },
+  {
+   "at_ms": 9880,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 2 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 1
+   },
+   "seq": 26
+  },
+  {
+   "at_ms": 10220,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 3 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 2
+   },
+   "seq": 27
+  },
+  {
+   "at_ms": 10560,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 4 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 3
+   },
+   "seq": 28
+  },
+  {
+   "at_ms": 10900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 5 read directly",
+   "detail": {
+    "page": 5,
+    "confidence": null
+   },
+   "seq": 29
+  },
+  {
+   "at_ms": 11200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 6: scanned, reading with OCR",
+   "detail": {
+    "page": 6,
+    "method": "ocr"
+   },
+   "seq": 30
+  },
+  {
+   "at_ms": 12633,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 6: line group 1 of 2 read",
+   "detail": {
+    "page": 6,
+    "paragraph": 0
+   },
+   "seq": 31
+  },
+  {
+   "at_ms": 14066,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 6: line group 2 of 2 read",
+   "detail": {
+    "page": 6,
+    "paragraph": 1
+   },
+   "seq": 32
+  },
+  {
+   "at_ms": 15500,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 6 read with OCR, confidence 0.90",
+   "detail": {
+    "page": 6,
+    "confidence": 0.9
+   },
+   "seq": 33
+  },
+  {
+   "at_ms": 15800,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 7: reading the text directly",
+   "detail": {
+    "page": 7,
+    "method": "direct"
+   },
+   "seq": 34
+  },
+  {
+   "at_ms": 16366,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 7: line group 1 of 2 read",
+   "detail": {
+    "page": 7,
+    "paragraph": 0
+   },
+   "seq": 35
+  },
+  {
+   "at_ms": 16933,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 7: line group 2 of 2 read",
+   "detail": {
+    "page": 7,
+    "paragraph": 1
+   },
+   "seq": 36
+  },
+  {
+   "at_ms": 17500,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 7 read directly",
+   "detail": {
+    "page": 7,
+    "confidence": null
+   },
+   "seq": 37
+  },
+  {
+   "at_ms": 17800,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "clauses_found",
+   "status": "done",
+   "message": "9 clauses found",
+   "detail": {
+    "clauses": 9
+   },
+   "seq": 38
+  },
+  {
+   "at_ms": 18300,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "read_done",
+   "status": "done",
+   "message": "OCR complete",
+   "detail": {
+    "pages": 7,
+    "clauses": 9
+   },
+   "seq": 39
+  },
+  {
+   "at_ms": 19700,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Extractor started",
+   "detail": {},
+   "seq": 40
+  },
+  {
+   "at_ms": 19700,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Verifier started. It does not see the answer of the Extractor.",
+   "detail": {},
+   "seq": 41
+  },
+  {
+   "at_ms": 21000,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Key fact statement (clause 2)",
+   "detail": {
+    "obligation": "RUN-004-O1"
+   },
+   "seq": 42
+  },
+  {
+   "at_ms": 21650,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Key fact statement (clause 2)",
+   "detail": {
+    "obligation": "RUN-004-O1"
+   },
+   "seq": 43
+  },
+  {
+   "at_ms": 22300,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Direct disbursal (clause 3)",
+   "detail": {
+    "obligation": "RUN-004-O2"
+   },
+   "seq": 44
+  },
+  {
+   "at_ms": 23100,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Direct disbursal (clause 3)",
+   "detail": {
+    "obligation": "RUN-004-O2"
+   },
+   "seq": 45
+  },
+  {
+   "at_ms": 23600,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Cooling-off period (clause 4)",
+   "detail": {
+    "obligation": "RUN-004-O3"
+   },
+   "seq": 46
+  },
+  {
+   "at_ms": 24550,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Cooling-off period (clause 4)",
+   "detail": {
+    "obligation": "RUN-004-O3"
+   },
+   "seq": 47
+  },
+  {
+   "at_ms": 24900,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Credit limit increase (clause 5)",
+   "detail": {
+    "obligation": "RUN-004-O4"
+   },
+   "seq": 48
+  },
+  {
+   "at_ms": 26000,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Credit limit increase (clause 5)",
+   "detail": {
+    "obligation": "RUN-004-O4"
+   },
+   "seq": 49
+  },
+  {
+   "at_ms": 26200,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Grievance officer (clause 6)",
+   "detail": {
+    "obligation": "RUN-004-O5"
+   },
+   "seq": 50
+  },
+  {
+   "at_ms": 27450,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Grievance officer (clause 6)",
+   "detail": {
+    "obligation": "RUN-004-O5"
+   },
+   "seq": 51
+  },
+  {
+   "at_ms": 27500,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Complaint time (clause 7)",
+   "detail": {
+    "obligation": "RUN-004-O6"
+   },
+   "seq": 52
+  },
+  {
+   "at_ms": 28800,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Data collection (clause 8)",
+   "detail": {
+    "obligation": "RUN-004-O7"
+   },
+   "seq": 53
+  },
+  {
+   "at_ms": 28900,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Complaint time (clause 7)",
+   "detail": {
+    "obligation": "RUN-004-O6"
+   },
+   "seq": 54
+  },
+  {
+   "at_ms": 30100,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Data location (clause 9)",
+   "detail": {
+    "obligation": "RUN-004-O8"
+   },
+   "seq": 55
+  },
+  {
+   "at_ms": 30350,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Data collection (clause 8)",
+   "detail": {
+    "obligation": "RUN-004-O7"
+   },
+   "seq": 56
+  },
+  {
+   "at_ms": 30600,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Extractor finished with 8 items",
+   "detail": {
+    "count": 8
+   },
+   "seq": 57
+  },
+  {
+   "at_ms": 31800,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Data location (clause 9)",
+   "detail": {
+    "obligation": "RUN-004-O8"
+   },
+   "seq": 58
+  },
+  {
+   "at_ms": 32300,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Verifier finished with 8 items",
+   "detail": {
+    "count": 8
+   },
+   "seq": 59
+  },
+  {
+   "at_ms": 33100,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Checking every quote against the page",
+   "detail": {},
+   "seq": 60
+  },
+  {
+   "at_ms": 33480,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 2: Key fact statement",
+   "detail": {
+    "obligation": "RUN-004-O1"
+   },
+   "seq": 61
+  },
+  {
+   "at_ms": 33860,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 2: Direct disbursal",
+   "detail": {
+    "obligation": "RUN-004-O2"
+   },
+   "seq": 62
+  },
+  {
+   "at_ms": 34240,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 3: Cooling-off period",
+   "detail": {
+    "obligation": "RUN-004-O3"
+   },
+   "seq": 63
+  },
+  {
+   "at_ms": 34620,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 4: Credit limit increase",
+   "detail": {
+    "obligation": "RUN-004-O4"
+   },
+   "seq": 64
+  },
+  {
+   "at_ms": 35000,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 5: Grievance officer",
+   "detail": {
+    "obligation": "RUN-004-O5"
+   },
+   "seq": 65
+  },
+  {
+   "at_ms": 35380,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 5: Complaint time",
+   "detail": {
+    "obligation": "RUN-004-O6"
+   },
+   "seq": 66
+  },
+  {
+   "at_ms": 35760,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 6: Data collection",
+   "detail": {
+    "obligation": "RUN-004-O7"
+   },
+   "seq": 67
+  },
+  {
+   "at_ms": 36140,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 7: Data location",
+   "detail": {
+    "obligation": "RUN-004-O8"
+   },
+   "seq": 68
+  },
+  {
+   "at_ms": 36840,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "readers_compared",
+   "status": "done",
+   "message": "7 agreed, 1 disputed",
+   "detail": {
+    "agreed": 7,
+    "disputed": 1
+   },
+   "seq": 69
+  },
+  {
+   "at_ms": 37940,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Advocate started",
+   "detail": {},
+   "seq": 70
+  },
+  {
+   "at_ms": 38240,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Arguing that it applies: Data collection",
+   "detail": {
+    "obligation": "RUN-004-O7"
+   },
+   "seq": 71
+  },
+  {
+   "at_ms": 42140,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Argument ready: Data collection",
+   "detail": {
+    "obligation": "RUN-004-O7"
+   },
+   "seq": 72
+  },
+  {
+   "at_ms": 42190,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Advocate finished",
+   "detail": {
+    "count": 1
+   },
+   "seq": 73
+  },
+  {
+   "at_ms": 42240,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Challenger started",
+   "detail": {},
+   "seq": 74
+  },
+  {
+   "at_ms": 42340,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Answering the Advocate: Data collection",
+   "detail": {
+    "obligation": "RUN-004-O7"
+   },
+   "seq": 75
+  },
+  {
+   "at_ms": 46240,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Reply ready: Data collection",
+   "detail": {
+    "obligation": "RUN-004-O7"
+   },
+   "seq": 76
+  },
+  {
+   "at_ms": 46290,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Adjudicator started",
+   "detail": {},
+   "seq": 77
+  },
+  {
+   "at_ms": 46290,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Challenger finished",
+   "detail": {
+    "count": 1
+   },
+   "seq": 78
+  },
+  {
+   "at_ms": 48140,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "ruling",
+   "status": "done",
+   "message": "Ruling: applies (Data collection)",
+   "detail": {
+    "obligation": "RUN-004-O7"
+   },
+   "seq": 79
+  },
+  {
+   "at_ms": 48240,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Adjudicator finished",
+   "detail": {
+    "count": 1
+   },
+   "seq": 80
+  },
+  {
+   "at_ms": 49440,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Comparing circular, policy and live rule",
+   "detail": {},
+   "seq": 81
+  },
+  {
+   "at_ms": 49770,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Key fact statement, circular and policy: not compared",
+   "detail": {
+    "obligation": "RUN-004-O1",
+    "pair": "circular_policy",
+    "result": "not_compared"
+   },
+   "seq": 82
+  },
+  {
+   "at_ms": 50100,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Key fact statement, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-004-O1",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 83
+  },
+  {
+   "at_ms": 50430,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Key fact statement, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-004-O1",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 84
+  },
+  {
+   "at_ms": 50760,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Direct disbursal, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-004-O2",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 85
+  },
+  {
+   "at_ms": 51090,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Direct disbursal, circular and live rule: same",
+   "detail": {
+    "obligation": "RUN-004-O2",
+    "pair": "circular_rule",
+    "result": "same"
+   },
+   "seq": 86
+  },
+  {
+   "at_ms": 51420,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Direct disbursal, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-004-O2",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 87
+  },
+  {
+   "at_ms": 51750,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Cooling-off period, circular and policy: different",
+   "detail": {
+    "obligation": "RUN-004-O3",
+    "pair": "circular_policy",
+    "result": "different"
+   },
+   "seq": 88
+  },
+  {
+   "at_ms": 52080,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Cooling-off period, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-004-O3",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 89
+  },
+  {
+   "at_ms": 52410,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Cooling-off period, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-004-O3",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 90
+  },
+  {
+   "at_ms": 52740,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Credit limit increase, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-004-O4",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 91
+  },
+  {
+   "at_ms": 53070,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Credit limit increase, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-004-O4",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 92
+  },
+  {
+   "at_ms": 53400,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Credit limit increase, policy and live rule: different",
+   "detail": {
+    "obligation": "RUN-004-O4",
+    "pair": "policy_rule",
+    "result": "different"
+   },
+   "seq": 93
+  },
+  {
+   "at_ms": 53730,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Grievance officer, circular and policy: not compared",
+   "detail": {
+    "obligation": "RUN-004-O5",
+    "pair": "circular_policy",
+    "result": "not_compared"
+   },
+   "seq": 94
+  },
+  {
+   "at_ms": 54060,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Grievance officer, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-004-O5",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 95
+  },
+  {
+   "at_ms": 54390,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Grievance officer, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-004-O5",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 96
+  },
+  {
+   "at_ms": 54720,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Complaint time, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-004-O6",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 97
+  },
+  {
+   "at_ms": 55050,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Complaint time, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-004-O6",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 98
+  },
+  {
+   "at_ms": 55380,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Complaint time, policy and live rule: different",
+   "detail": {
+    "obligation": "RUN-004-O6",
+    "pair": "policy_rule",
+    "result": "different"
+   },
+   "seq": 99
+  },
+  {
+   "at_ms": 55710,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Data collection, circular and policy: not compared",
+   "detail": {
+    "obligation": "RUN-004-O7",
+    "pair": "circular_policy",
+    "result": "not_compared"
+   },
+   "seq": 100
+  },
+  {
+   "at_ms": 56040,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Data collection, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-004-O7",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 101
+  },
+  {
+   "at_ms": 56370,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Data collection, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-004-O7",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 102
+  },
+  {
+   "at_ms": 56700,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Data location, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-004-O8",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 103
+  },
+  {
+   "at_ms": 57030,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Data location, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-004-O8",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 104
+  },
+  {
+   "at_ms": 57360,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Data location, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-004-O8",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 105
+  },
+  {
+   "at_ms": 57860,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "6 differences found",
+   "detail": {
+    "count": 6
+   },
+   "seq": 106
+  },
+  {
+   "at_ms": 58860,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Gap Analyst started",
+   "detail": {},
+   "seq": 107
+  },
+  {
+   "at_ms": 59560,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "gap_found",
+   "status": "warning",
+   "message": "Gap: Key fact statement has no policy and no rule",
+   "detail": {
+    "obligation": "RUN-004-O1"
+   },
+   "seq": 108
+  },
+  {
+   "at_ms": 60260,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "gap_found",
+   "status": "warning",
+   "message": "Gap: Grievance officer has no policy and no rule",
+   "detail": {
+    "obligation": "RUN-004-O5"
+   },
+   "seq": 109
+  },
+  {
+   "at_ms": 60960,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "gap_found",
+   "status": "warning",
+   "message": "Gap: Data collection has no policy and no rule",
+   "detail": {
+    "obligation": "RUN-004-O7"
+   },
+   "seq": 110
+  },
+  {
+   "at_ms": 61660,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update policy clause 3.2: Cooling-off period",
+   "detail": {
+    "change": "RUN-004-C1"
+   },
+   "seq": 111
+  },
+  {
+   "at_ms": 62360,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Cooling-off period",
+   "detail": {
+    "change": "RUN-004-C2"
+   },
+   "seq": 112
+  },
+  {
+   "at_ms": 63060,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Credit limit increase",
+   "detail": {
+    "change": "RUN-004-C3"
+   },
+   "seq": 113
+  },
+  {
+   "at_ms": 63760,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Complaint time",
+   "detail": {
+    "change": "RUN-004-C4"
+   },
+   "seq": 114
+  },
+  {
+   "at_ms": 64360,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "4 changes suggested, 3 gaps noted",
+   "detail": {
+    "changes": 4,
+    "gaps": 3
+   },
+   "seq": 115
+  },
+  {
+   "at_ms": 65160,
+   "stage": "done",
+   "agent": "C6",
+   "kind": "run_done",
+   "status": "done",
+   "message": "Analysis complete. The record is sealed.",
+   "detail": {},
+   "seq": 116
+  }
+ ]
+}

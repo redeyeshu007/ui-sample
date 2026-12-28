@@ -1,0 +1,35 @@
+[
+ {
+  "draft_id": "RULE-MSE-PREPAY:v2",
+  "percent": 25,
+  "steps": [
+   5,
+   25,
+   50,
+   100
+  ],
+  "started_at": "2026-08-03T09:00:00+05:30",
+  "monitors": [
+   {
+    "name": "Decisions made",
+    "state": "good",
+    "note": "412 decisions in this group"
+   },
+   {
+    "name": "Errors",
+    "state": "good",
+    "note": "No failed decisions"
+   },
+   {
+    "name": "Critical issues",
+    "state": "good",
+    "note": "None open"
+   },
+   {
+    "name": "Customer complaints",
+    "state": "unknown",
+    "note": "No complaint data has arrived yet"
+   }
+  ]
+ }
+]

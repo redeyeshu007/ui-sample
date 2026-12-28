@@ -1,0 +1,12 @@
+[
+ {
+  "id": "UPD-01",
+  "rule_id": "RULE-KYC-RESTRICT",
+  "title": "Wait 30 days after the third notice before restricting an account",
+  "before": "due date has passed THEN restrict the account at once",
+  "after": "30 days have passed since the third notice THEN restrict the account",
+  "state": "pending",
+  "from_change": "RUN-003-C5",
+  "created_at": "2026-09-24T12:00:00+05:30"
+ }
+]

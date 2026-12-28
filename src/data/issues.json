@@ -1,0 +1,32 @@
+[
+ {
+  "id": "ISS-101",
+  "severity": "medium",
+  "status": "open",
+  "rule_id": "RULE-MSE-PREPAY",
+  "title": "Old charge shown on one printed statement",
+  "detail": "The statement template still prints the 2% line, although nothing was charged.",
+  "reported_by": "analyst",
+  "reported_at": "2026-08-12T12:10:00+05:30"
+ },
+ {
+  "id": "ISS-102",
+  "severity": "low",
+  "status": "acknowledged",
+  "rule_id": "RULE-MSE-COLLATERAL",
+  "title": "Help text still says ₹10 lakh",
+  "detail": "The help text beside the amount field was not updated.",
+  "reported_by": "analyst",
+  "reported_at": "2026-07-29T10:35:00+05:30"
+ },
+ {
+  "id": "ISS-103",
+  "severity": "high",
+  "status": "resolved",
+  "rule_id": "RULE-MSE-PREPAY",
+  "title": "Charge applied to two accounts in the test group",
+  "detail": "Two accounts kept the old version for one day. The charge was returned.",
+  "reported_by": "approver",
+  "reported_at": "2026-08-05T17:20:00+05:30"
+ }
+]

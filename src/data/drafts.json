@@ -1,0 +1,94 @@
+[
+ {
+  "id": "RULE-MSE-COLLATERAL:v2",
+  "rule_id": "RULE-MSE-COLLATERAL",
+  "version": 2,
+  "status": "live",
+  "condition": "segment is micro or small AND amount is at most ₹20,00,000 THEN collateral is not required",
+  "from_change": "RUN-001-C2",
+  "created_at": "2026-07-17T09:30:00+05:30",
+  "created_by": "approver",
+  "backtest": {
+   "past_decisions": 4200,
+   "would_change": 318,
+   "errors": 0
+  },
+  "rollout_percent": 100
+ },
+ {
+  "id": "RULE-MSE-PREPAY:v2",
+  "rule_id": "RULE-MSE-PREPAY",
+  "version": 2,
+  "status": "rollout",
+  "condition": "loan is prepaid AND rate type is floating AND segment is micro or small THEN charge nothing",
+  "from_change": "RUN-001-C4",
+  "created_at": "2026-07-17T09:50:00+05:30",
+  "created_by": "approver",
+  "backtest": {
+   "past_decisions": 3650,
+   "would_change": 97,
+   "errors": 0
+  },
+  "rollout_percent": 25
+ },
+ {
+  "id": "RULE-PENAL-METHOD:v2",
+  "rule_id": "RULE-PENAL-METHOD",
+  "version": 2,
+  "status": "awaiting_signatures",
+  "condition": "loan terms are breached THEN apply a separate penal charge and keep the interest rate",
+  "from_change": "RUN-002-C1",
+  "created_at": "2026-08-26T10:15:00+05:30",
+  "created_by": "approver",
+  "backtest": {
+   "past_decisions": 5100,
+   "would_change": 642,
+   "errors": 0
+  },
+  "rollout_percent": null
+ },
+ {
+  "id": "RULE-PENAL-REMINDER:v2",
+  "rule_id": "RULE-PENAL-REMINDER",
+  "version": 2,
+  "status": "awaiting_signatures",
+  "condition": "reminder is sent THEN use the template that states the penal charges",
+  "from_change": "RUN-002-C3",
+  "created_at": "2026-08-26T10:40:00+05:30",
+  "created_by": "approver",
+  "backtest": {
+   "past_decisions": 1900,
+   "would_change": 1900,
+   "errors": 0
+  },
+  "rollout_percent": null
+ },
+ {
+  "id": "RULE-KYC-MEDIUM:v2",
+  "rule_id": "RULE-KYC-MEDIUM",
+  "version": 2,
+  "status": "awaiting_signatures",
+  "condition": "risk is medium THEN update every 8 years",
+  "from_change": "RUN-003-C1",
+  "created_at": "2026-09-24T11:00:00+05:30",
+  "created_by": "approver",
+  "backtest": {
+   "past_decisions": 7400,
+   "would_change": 866,
+   "errors": 0
+  },
+  "rollout_percent": null
+ },
+ {
+  "id": "RULE-KYC-NOTICE:v2",
+  "rule_id": "RULE-KYC-NOTICE",
+  "version": 2,
+  "status": "awaiting_signatures",
+  "condition": "update is due THEN send 3 notices before the date",
+  "from_change": "RUN-003-C4",
+  "created_at": "2026-09-24T11:20:00+05:30",
+  "created_by": "approver",
+  "backtest": null,
+  "rollout_percent": null
+ }
+]

@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0; background: var(--canvas); color: var(--ink);
+  font-family: var(--font-sans); font-size: 14px; font-weight: 500; line-height: 1.45;
+  font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; overflow: hidden;
+}
+
+@layer base {
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  ::selection { background: var(--step-1); color: var(--ink); }
+}
+
+@layer components {
+  /* surfaces */
+  .pane { position: relative; min-width: 0; border-radius: 22px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line), var(--shadow); }
+  .glass { position: relative; min-width: 0; border-radius: 22px; background: var(--glass); box-shadow: inset 0 0 0 1px var(--rim), var(--shadow); }
+  .pop { background: var(--surface); box-shadow: var(--shadow-pop), inset 0 0 0 1px var(--line); }
+  .well { background: var(--well); }
+
+  /* fills: black or white, chosen by what is behind */
+  .f-black, .ink-card { background: var(--fill-strong); color: var(--on-ink); --good: var(--status-good-on-dark); --bad: var(--status-bad-on-dark); }
+  .ink-card { border-radius: 22px; }
+  .f-white { background: var(--fill-light); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); --good: var(--status-good); --bad: var(--status-bad); }
+  .f-grey { background: var(--fill-soft); color: var(--ink); --good: var(--status-good); --bad: var(--status-bad); }
+  .f-hatch { background: repeating-linear-gradient(-45deg, var(--hatch) 0 2px, transparent 2px 7px), var(--hatch-bg); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); --good: var(--status-good); --bad: var(--status-bad); }
+  /* a black item inside a black container turns white, so the two never merge */
+  :is(.f-black, .ink-card) .f-black { background: var(--fill-light); color: var(--ink); --good: var(--status-good); --bad: var(--status-bad); }
+  /* grey text follows the nearest surface it stands on */
+  .f-black, .ink-card { --ink-soft: var(--on-dark-soft); --ink-quiet: var(--on-dark-soft); }
+  .f-white, .f-grey, .f-hatch, :is(.f-black, .ink-card) .f-black { --ink-soft: var(--soft-on-light); --ink-quiet: var(--soft-on-light); }
+  /* a marked quote or a differing word */
+  .marked { background: var(--step-1); color: var(--ink); border-bottom: 2px solid var(--ink); }
+  .edge-ink { box-shadow: inset 0 0 0 1.5px var(--ink); }
+  .mark-good { color: var(--good); }
+  .mark-bad { color: var(--bad); }
+
+  /* buttons: one pill shape */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 40px; padding: 0 18px; border: 0; border-radius: 999px; font-weight: 600; font-size: 13.5px; white-space: nowrap; transition: transform .2s var(--expo), filter .2s, background-color .2s, box-shadow .2s; }
+  .btn:active:not(:disabled) { transform: scale(.97); }
+  .btn:disabled { opacity: .5; }
+  .btn-main { background: var(--fill-strong); color: var(--on-ink); box-shadow: var(--shadow-lift); }
+  .btn-main:hover:not(:disabled) { background: var(--fill-strong-hover); }
+  :is(.f-black, .ink-card) .btn-main { background: var(--fill-light); color: var(--ink); }
+  :is(.f-black, .ink-card) .btn-main:hover:not(:disabled) { background: var(--fill-soft); }
+  .btn-second { background: var(--fill-light); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
+  .btn-second:hover:not(:disabled) { background: var(--fill-soft); box-shadow: inset 0 0 0 1px var(--ink-quiet); }
+  .btn-quiet { background: transparent; color: var(--ink-soft); }
+  .btn-quiet:hover:not(:disabled) { background: var(--well); color: var(--ink); }
+  .btn-danger { background: var(--fill-light); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+  .btn-danger:hover:not(:disabled) { background: var(--fill-soft); }
+  .btn-sm { height: 34px; padding: 0 13px; font-size: 12.5px; }
+
+  .input { width: 100%; height: 40px; padding: 0 14px; border: 0; border-radius: 14px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line-2); color: var(--ink); font: inherit; }
+  textarea.input { height: auto; min-height: 84px; padding: 10px 14px; resize: vertical; }
+  .input:focus { outline: none; box-shadow: inset 0 0 0 1.5px var(--ink); }
+  .input::placeholder { color: var(--ink-quiet); }
+
+  .chip { display: inline-flex; align-items: center; gap: 5px; min-height: 22px; padding: 1px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+
+  /* tables become cards on small screens */
+  .table { width: 100%; border-collapse: collapse; text-align: left; }
+  .table th { padding: 10px 14px; font-size: 12.5px; font-weight: 600; color: var(--ink-quiet); border-bottom: 1px solid var(--line); }
+  .table td { padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+  .table tr:last-child td { border-bottom: 0; }
+  .table tbody tr { transition: background-color .15s; }
+  .table tbody tr:hover { background: var(--well); }
+  .table .num { text-align: right; }
+  @media (max-width: 767.98px) {
+    .table thead { display: none; }
+    .table, .table tbody, .table tr, .table td { display: block; }
+    .table tr { padding: 10px 4px; border-bottom: 1px solid var(--line); }
+    .table tr:last-child { border-bottom: 0; }
+    .table td { display: flex; gap: 12px; justify-content: space-between; padding: 4px 12px; border: 0; }
+    .table td::before { content: attr(data-label); flex: none; color: var(--ink-quiet); font-size: 12.5px; }
+    .table td[data-label=""]::before { content: none; }
+    .table td > * { min-width: 0; }
+    .table .num { text-align: right; }
+  }
+
+  .scroll { scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
+  .noscroll { scrollbar-width: none; }
+  .noscroll::-webkit-scrollbar { display: none; }
+
+  .mesh i { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .95; }
+  .mesh i:nth-child(1) { width: 62vmax; height: 62vmax; left: -18vmax; top: -24vmax; background: radial-gradient(closest-side, var(--mesh-a), transparent); animation: drift-a 26s ease-in-out infinite alternate; }
+  .mesh i:nth-child(2) { width: 70vmax; height: 70vmax; right: -24vmax; bottom: -30vmax; background: radial-gradient(closest-side, var(--mesh-b), transparent); animation: drift-b 32s ease-in-out infinite alternate; }
+  .mesh i:nth-child(3) { width: 46vmax; height: 46vmax; right: 8vmax; top: -16vmax; background: radial-gradient(closest-side, var(--mesh-c), transparent); animation: drift-c 22s ease-in-out infinite alternate; }
+
+  .dock-btn { position: relative; display: grid; place-items: center; width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: transparent; color: var(--on-ink); opacity: .76; transition: opacity .2s, background-color .2s; }
+  .dock-btn:hover, .dock-btn:focus-visible, .dock-btn[aria-current="page"], .dock-btn[aria-expanded="true"] { opacity: 1; background: var(--on-dark-fill); }
+  .dock-btn:focus-visible { outline-color: var(--on-ink); }
+  .dock-btn[aria-current="page"]::after { content: ''; position: absolute; right: 3px; top: 50%; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; background: var(--white); }
+  .dock-tip { position: absolute; left: calc(100% + 14px); top: 50%; translate: 0 -50%; padding: 6px 10px; border-radius: 10px; background: var(--surface); color: var(--ink); box-shadow: var(--shadow-pop); font-size: 12.5px; font-weight: 600; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .18s; }
+  .dock-btn:hover .dock-tip, .dock-btn:focus-visible .dock-tip { opacity: 1; }
+  @media (max-width: 1023.98px) {
+    .dock-btn[aria-current="page"]::after { right: auto; left: 50%; top: auto; bottom: 3px; margin: 0 0 0 -2.5px; }
+    .dock-tip { display: none; }
+  }
+
+  .shimmer { border-radius: 18px; background: linear-gradient(100deg, var(--well) 35%, var(--line-2) 50%, var(--well) 65%); background-size: 300% 100%; animation: shimmer 1.6s linear infinite; }
+  .pulse::after { content: ''; position: absolute; inset: -3px; border-radius: 50%; border: 2px solid var(--fill-mid); animation: ping 2s cubic-bezier(.2,.6,.3,1) infinite; }
+  /* working: the movement says so, not a colour */
+  .working-light { background: linear-gradient(90deg, var(--fill-light) 30%, var(--step-1) 50%, var(--fill-light) 70%); background-size: 200% 100%; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); animation: shimmer 1.8s linear infinite; }
+  .scan { position: absolute; left: 0; right: 0; height: 22%; background: linear-gradient(180deg, transparent, var(--scan)); border-bottom: 2px solid var(--ink); animation: scan 2.4s ease-in-out infinite alternate; pointer-events: none; }
+  .fresh { animation: fresh 2.4s ease-out; }
+  .wire-dash { animation: dash 1s linear infinite; }
+}
+
+@keyframes drift-a { to { transform: translate3d(8vmax, 6vmax, 0) scale(1.08); } }
+@keyframes drift-b { to { transform: translate3d(-7vmax, -5vmax, 0) scale(1.1); } }
+@keyframes drift-c { to { transform: translate3d(-6vmax, 7vmax, 0) scale(.92); } }
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@keyframes ping { 0% { transform: scale(.7); opacity: .9; } 80%, 100% { transform: scale(1.5); opacity: 0; } }
+@keyframes scan { from { top: -12%; } to { top: 90%; } }
+@keyframes fresh { 0%, 30% { background-color: var(--fill-soft); } 100% { background-color: transparent; } }
+@keyframes dash { to { stroke-dashoffset: -20; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mesh i, .shimmer, .pulse::after, .working-light, .scan, .fresh, .wire-dash { animation: none !important; }
+  .scan { top: 40%; }
+}

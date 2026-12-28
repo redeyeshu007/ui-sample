@@ -1,0 +1,1340 @@
+{
+ "id": "RUN-002",
+ "circular_id": "CIR-2026-021",
+ "title": "Penal Charges on Loan Accounts",
+ "issued_on": "2026-08-17",
+ "about": "All pages read directly. The policy was updated, the live rule was not.",
+ "playable_live": false,
+ "status": "succeeded",
+ "started_by": "analyst",
+ "started_at": "2026-08-21T14:05:00+05:30",
+ "page_count": 4,
+ "ocr_pages": 0,
+ "pdf": "pdf/CIR-2026-021.pdf",
+ "pdf_bytes": 67136,
+ "policy_id": "POL-PENAL",
+ "policy_version": 2,
+ "pages": [
+  {
+   "page": 1,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-021/1.jpg",
+   "text": "SPECIMEN CIRCULAR  ·  CIR-2026-021\nPenal Charges on Loan Accounts\nIssued on 17 August 2026\n1. Purpose\nPenal charges are meant to build credit discipline. They are not meant to be a source of income for the bank.\n2. Penal charges, not penal interest\nA penalty for a breach of loan terms shall be treated as penal charges and shall not be levied as penal interest added to the rate of interest."
+  },
+  {
+   "page": 2,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-021/2.jpg",
+   "text": "3. No capitalisation\nThere shall be no capitalisation of penal charges, and no further interest shall be computed on them.\n4. Individual borrowers\nPenal charges on loans to individual borrowers for purposes other than business shall not be higher than those applied to other borrowers for a similar breach."
+  },
+  {
+   "page": 3,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-021/3.jpg",
+   "text": "5. Disclosure\nThe amount of and reason for penal charges shall be clearly disclosed in the loan agreement and on the website of the bank."
+  },
+  {
+   "page": 4,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-021/4.jpg",
+   "text": "6. Reminders\nWhenever a reminder of a breach is sent to a borrower, the applicable penal charges shall be stated in it."
+  }
+ ],
+ "clauses": [
+  {
+   "number": "1",
+   "heading": "Purpose",
+   "text": "Penal charges are meant to build credit discipline. They are not meant to be a source of income for the bank.",
+   "page": 1
+  },
+  {
+   "number": "2",
+   "heading": "Penal charges, not penal interest",
+   "text": "A penalty for a breach of loan terms shall be treated as penal charges and shall not be levied as penal interest added to the rate of interest.",
+   "page": 1
+  },
+  {
+   "number": "3",
+   "heading": "No capitalisation",
+   "text": "There shall be no capitalisation of penal charges, and no further interest shall be computed on them.",
+   "page": 2
+  },
+  {
+   "number": "4",
+   "heading": "Individual borrowers",
+   "text": "Penal charges on loans to individual borrowers for purposes other than business shall not be higher than those applied to other borrowers for a similar breach.",
+   "page": 2
+  },
+  {
+   "number": "5",
+   "heading": "Disclosure",
+   "text": "The amount of and reason for penal charges shall be clearly disclosed in the loan agreement and on the website of the bank.",
+   "page": 3
+  },
+  {
+   "number": "6",
+   "heading": "Reminders",
+   "text": "Whenever a reminder of a breach is sent to a borrower, the applicable penal charges shall be stated in it.",
+   "page": 4
+  }
+ ],
+ "obligations": [
+  {
+   "id": "RUN-002-O1",
+   "title": "Method of charging",
+   "requirement": "Charge a breach as a separate penal charge and not as extra interest",
+   "clause": "2",
+   "page": 1,
+   "quote": "shall not be levied as penal interest added to the rate of interest",
+   "char_start": 324,
+   "char_end": 391,
+   "quote_boxes": [
+    {
+     "x": 0.2866,
+     "y": 0.3759,
+     "w": 0.5926,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.405,
+     "w": 0.1893,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "Separate charge",
+    "policy": "Separate charge",
+    "rule": "2% added to interest"
+   },
+   "policy_clause_id": "POL-PENAL:2.1",
+   "rule_id": "RULE-PENAL-METHOD",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "different",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-002-C1"
+   ]
+  },
+  {
+   "id": "RUN-002-O2",
+   "title": "No capitalisation",
+   "requirement": "Do not add penal charges to the principal",
+   "clause": "3",
+   "page": 2,
+   "quote": "There shall be no capitalisation of penal charges",
+   "char_start": 21,
+   "char_end": 70,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.591,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "same",
+   "values": {
+    "circular": "Not capitalised",
+    "policy": "Not capitalised",
+    "rule": "Not capitalised"
+   },
+   "policy_clause_id": "POL-PENAL:2.2",
+   "rule_id": "RULE-PENAL-CAPITAL",
+   "rule_version": 2,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "same",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-002-O3",
+   "title": "Fair treatment",
+   "requirement": "Do not charge individuals more than other borrowers for a similar breach",
+   "clause": "4",
+   "page": 2,
+   "quote": "shall not be higher than those applied to other borrowers for a similar breach",
+   "char_start": 227,
+   "char_end": 305,
+   "quote_boxes": [
+    {
+     "x": 0.376,
+     "y": 0.2961,
+     "w": 0.495,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.3252,
+     "w": 0.4477,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "same",
+   "values": {
+    "circular": "Not higher",
+    "policy": "Not higher",
+    "rule": null
+   },
+   "policy_clause_id": "POL-PENAL:2.3",
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-002-O4",
+   "title": "Disclosure",
+   "requirement": "State the amount and reason in the agreement and on the website",
+   "clause": "5",
+   "page": 3,
+   "quote": "shall be clearly disclosed in the loan agreement and on the website of the bank",
+   "char_start": 57,
+   "char_end": 136,
+   "quote_boxes": [
+    {
+     "x": 0.6698,
+     "y": 0.1402,
+     "w": 0.1911,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.7022,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1984,
+     "w": 0.0686,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "same",
+   "values": {
+    "circular": "Agreement and website",
+    "policy": "Agreement and website",
+    "rule": null
+   },
+   "policy_clause_id": "POL-PENAL:3.1",
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-002-O5",
+   "title": "Reminder content",
+   "requirement": "State the penal charges in every reminder",
+   "clause": "6",
+   "page": 4,
+   "quote": "the applicable penal charges shall be stated in it",
+   "char_start": 68,
+   "char_end": 118,
+   "quote_boxes": [
+    {
+     "x": 0.8063,
+     "y": 0.1402,
+     "w": 0.0486,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.5447,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "In every reminder",
+    "policy": "Only on request",
+    "rule": "Left out of the message"
+   },
+   "policy_clause_id": "POL-PENAL:3.2",
+   "rule_id": "RULE-PENAL-REMINDER",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "different",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "different",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-002-C2",
+    "RUN-002-C3"
+   ]
+  }
+ ],
+ "gaps": [],
+ "changes": [
+  {
+   "target": "rule",
+   "obligation_id": "RUN-002-O1",
+   "title": "Update live rule: Method of charging",
+   "target_id": "RULE-PENAL-METHOD",
+   "before": "2% added to interest",
+   "after": "Separate charge",
+   "id": "RUN-002-C1",
+   "run_id": "RUN-002",
+   "reason": "The circular says \"shall not be levied as penal interest added to the rate of interest\".",
+   "proposed_condition": "loan terms are breached THEN apply a separate penal charge and keep the interest rate",
+   "state": "approved"
+  },
+  {
+   "target": "policy",
+   "obligation_id": "RUN-002-O5",
+   "title": "Update policy clause 3.2: Reminder content",
+   "target_id": "POL-PENAL:3.2",
+   "before": "Only on request",
+   "after": "In every reminder",
+   "id": "RUN-002-C2",
+   "run_id": "RUN-002",
+   "reason": "The circular says \"the applicable penal charges shall be stated in it\".",
+   "proposed_condition": null,
+   "state": "approved"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-002-O5",
+   "title": "Update live rule: Reminder content",
+   "target_id": "RULE-PENAL-REMINDER",
+   "before": "Left out of the message",
+   "after": "In every reminder",
+   "id": "RUN-002-C3",
+   "run_id": "RUN-002",
+   "reason": "The circular says \"the applicable penal charges shall be stated in it\".",
+   "proposed_condition": "reminder is sent THEN use the template that states the penal charges",
+   "state": "approved"
+  }
+ ],
+ "counts": {
+  "obligations": 5,
+  "agreed": 5,
+  "disputed": 0,
+  "same": 3,
+  "different": 2,
+  "gaps": 0,
+  "no_duty": 0,
+  "differences": 5,
+  "changes": 3,
+  "pairs": {
+   "circular_policy": {
+    "same": 4,
+    "different": 1,
+    "not_compared": 0
+   },
+   "circular_rule": {
+    "same": 1,
+    "different": 2,
+    "not_compared": 2
+   },
+   "policy_rule": {
+    "same": 1,
+    "different": 2,
+    "not_compared": 2
+   }
+  }
+ },
+ "duration_s": 35,
+ "finished_at": "2026-08-21T14:05:35+05:30",
+ "events": [
+  {
+   "at_ms": 0,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "run_started",
+   "status": "started",
+   "message": "Analysis started",
+   "detail": {},
+   "seq": 1
+  },
+  {
+   "at_ms": 700,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "pages_total",
+   "status": "info",
+   "message": "4 pages to read",
+   "detail": {
+    "total": 4
+   },
+   "seq": 2
+  },
+  {
+   "at_ms": 1200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 1: reading the text directly",
+   "detail": {
+    "page": 1,
+    "method": "direct"
+   },
+   "seq": 3
+  },
+  {
+   "at_ms": 1412,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 1 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 0
+   },
+   "seq": 4
+  },
+  {
+   "at_ms": 1625,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 2 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 1
+   },
+   "seq": 5
+  },
+  {
+   "at_ms": 1837,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 3 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 2
+   },
+   "seq": 6
+  },
+  {
+   "at_ms": 2050,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 4 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 3
+   },
+   "seq": 7
+  },
+  {
+   "at_ms": 2262,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 5 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 4
+   },
+   "seq": 8
+  },
+  {
+   "at_ms": 2475,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 6 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 5
+   },
+   "seq": 9
+  },
+  {
+   "at_ms": 2687,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 7 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 6
+   },
+   "seq": 10
+  },
+  {
+   "at_ms": 2900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 1 read directly",
+   "detail": {
+    "page": 1,
+    "confidence": null
+   },
+   "seq": 11
+  },
+  {
+   "at_ms": 3200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 2: reading the text directly",
+   "detail": {
+    "page": 2,
+    "method": "direct"
+   },
+   "seq": 12
+  },
+  {
+   "at_ms": 3540,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 1 of 4 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 0
+   },
+   "seq": 13
+  },
+  {
+   "at_ms": 3880,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 2 of 4 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 1
+   },
+   "seq": 14
+  },
+  {
+   "at_ms": 4220,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 3 of 4 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 2
+   },
+   "seq": 15
+  },
+  {
+   "at_ms": 4560,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 4 of 4 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 3
+   },
+   "seq": 16
+  },
+  {
+   "at_ms": 4900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 2 read directly",
+   "detail": {
+    "page": 2,
+    "confidence": null
+   },
+   "seq": 17
+  },
+  {
+   "at_ms": 5200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 3: reading the text directly",
+   "detail": {
+    "page": 3,
+    "method": "direct"
+   },
+   "seq": 18
+  },
+  {
+   "at_ms": 5766,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 1 of 2 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 0
+   },
+   "seq": 19
+  },
+  {
+   "at_ms": 6333,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 2 of 2 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 1
+   },
+   "seq": 20
+  },
+  {
+   "at_ms": 6900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 3 read directly",
+   "detail": {
+    "page": 3,
+    "confidence": null
+   },
+   "seq": 21
+  },
+  {
+   "at_ms": 7200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 4: reading the text directly",
+   "detail": {
+    "page": 4,
+    "method": "direct"
+   },
+   "seq": 22
+  },
+  {
+   "at_ms": 7766,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 1 of 2 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 0
+   },
+   "seq": 23
+  },
+  {
+   "at_ms": 8333,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 2 of 2 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 1
+   },
+   "seq": 24
+  },
+  {
+   "at_ms": 8900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 4 read directly",
+   "detail": {
+    "page": 4,
+    "confidence": null
+   },
+   "seq": 25
+  },
+  {
+   "at_ms": 9200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "clauses_found",
+   "status": "done",
+   "message": "6 clauses found",
+   "detail": {
+    "clauses": 6
+   },
+   "seq": 26
+  },
+  {
+   "at_ms": 9700,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "read_done",
+   "status": "done",
+   "message": "Reading complete",
+   "detail": {
+    "pages": 4,
+    "clauses": 6
+   },
+   "seq": 27
+  },
+  {
+   "at_ms": 11100,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Extractor started",
+   "detail": {},
+   "seq": 28
+  },
+  {
+   "at_ms": 11100,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Verifier started. It does not see the answer of the Extractor.",
+   "detail": {},
+   "seq": 29
+  },
+  {
+   "at_ms": 12400,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Method of charging (clause 2)",
+   "detail": {
+    "obligation": "RUN-002-O1"
+   },
+   "seq": 30
+  },
+  {
+   "at_ms": 13050,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Method of charging (clause 2)",
+   "detail": {
+    "obligation": "RUN-002-O1"
+   },
+   "seq": 31
+  },
+  {
+   "at_ms": 13700,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: No capitalisation (clause 3)",
+   "detail": {
+    "obligation": "RUN-002-O2"
+   },
+   "seq": 32
+  },
+  {
+   "at_ms": 14500,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: No capitalisation (clause 3)",
+   "detail": {
+    "obligation": "RUN-002-O2"
+   },
+   "seq": 33
+  },
+  {
+   "at_ms": 15000,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Fair treatment (clause 4)",
+   "detail": {
+    "obligation": "RUN-002-O3"
+   },
+   "seq": 34
+  },
+  {
+   "at_ms": 15950,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Fair treatment (clause 4)",
+   "detail": {
+    "obligation": "RUN-002-O3"
+   },
+   "seq": 35
+  },
+  {
+   "at_ms": 16300,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Disclosure (clause 5)",
+   "detail": {
+    "obligation": "RUN-002-O4"
+   },
+   "seq": 36
+  },
+  {
+   "at_ms": 17400,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Disclosure (clause 5)",
+   "detail": {
+    "obligation": "RUN-002-O4"
+   },
+   "seq": 37
+  },
+  {
+   "at_ms": 17600,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Reminder content (clause 6)",
+   "detail": {
+    "obligation": "RUN-002-O5"
+   },
+   "seq": 38
+  },
+  {
+   "at_ms": 18100,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Extractor finished with 5 items",
+   "detail": {
+    "count": 5
+   },
+   "seq": 39
+  },
+  {
+   "at_ms": 18850,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Reminder content (clause 6)",
+   "detail": {
+    "obligation": "RUN-002-O5"
+   },
+   "seq": 40
+  },
+  {
+   "at_ms": 19350,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Verifier finished with 5 items",
+   "detail": {
+    "count": 5
+   },
+   "seq": 41
+  },
+  {
+   "at_ms": 20150,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Checking every quote against the page",
+   "detail": {},
+   "seq": 42
+  },
+  {
+   "at_ms": 20530,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 1: Method of charging",
+   "detail": {
+    "obligation": "RUN-002-O1"
+   },
+   "seq": 43
+  },
+  {
+   "at_ms": 20910,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 2: No capitalisation",
+   "detail": {
+    "obligation": "RUN-002-O2"
+   },
+   "seq": 44
+  },
+  {
+   "at_ms": 21290,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 2: Fair treatment",
+   "detail": {
+    "obligation": "RUN-002-O3"
+   },
+   "seq": 45
+  },
+  {
+   "at_ms": 21670,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 3: Disclosure",
+   "detail": {
+    "obligation": "RUN-002-O4"
+   },
+   "seq": 46
+  },
+  {
+   "at_ms": 22050,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 4: Reminder content",
+   "detail": {
+    "obligation": "RUN-002-O5"
+   },
+   "seq": 47
+  },
+  {
+   "at_ms": 22750,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "readers_compared",
+   "status": "done",
+   "message": "5 agreed, 0 disputed",
+   "detail": {
+    "agreed": 5,
+    "disputed": 0
+   },
+   "seq": 48
+  },
+  {
+   "at_ms": 23850,
+   "stage": "argument",
+   "agent": null,
+   "kind": "stage_skipped",
+   "status": "skipped",
+   "message": "Not needed: the two readers agreed on everything",
+   "detail": {},
+   "seq": 49
+  },
+  {
+   "at_ms": 24750,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Comparing circular, policy and live rule",
+   "detail": {},
+   "seq": 50
+  },
+  {
+   "at_ms": 25080,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Method of charging, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-002-O1",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 51
+  },
+  {
+   "at_ms": 25410,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Method of charging, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-002-O1",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 52
+  },
+  {
+   "at_ms": 25740,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Method of charging, policy and live rule: different",
+   "detail": {
+    "obligation": "RUN-002-O1",
+    "pair": "policy_rule",
+    "result": "different"
+   },
+   "seq": 53
+  },
+  {
+   "at_ms": 26070,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "No capitalisation, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-002-O2",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 54
+  },
+  {
+   "at_ms": 26400,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "No capitalisation, circular and live rule: same",
+   "detail": {
+    "obligation": "RUN-002-O2",
+    "pair": "circular_rule",
+    "result": "same"
+   },
+   "seq": 55
+  },
+  {
+   "at_ms": 26730,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "No capitalisation, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-002-O2",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 56
+  },
+  {
+   "at_ms": 27060,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Fair treatment, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-002-O3",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 57
+  },
+  {
+   "at_ms": 27390,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Fair treatment, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-002-O3",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 58
+  },
+  {
+   "at_ms": 27720,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Fair treatment, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-002-O3",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 59
+  },
+  {
+   "at_ms": 28050,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Disclosure, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-002-O4",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 60
+  },
+  {
+   "at_ms": 28380,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Disclosure, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-002-O4",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 61
+  },
+  {
+   "at_ms": 28710,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Disclosure, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-002-O4",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 62
+  },
+  {
+   "at_ms": 29040,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Reminder content, circular and policy: different",
+   "detail": {
+    "obligation": "RUN-002-O5",
+    "pair": "circular_policy",
+    "result": "different"
+   },
+   "seq": 63
+  },
+  {
+   "at_ms": 29370,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Reminder content, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-002-O5",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 64
+  },
+  {
+   "at_ms": 29700,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Reminder content, policy and live rule: different",
+   "detail": {
+    "obligation": "RUN-002-O5",
+    "pair": "policy_rule",
+    "result": "different"
+   },
+   "seq": 65
+  },
+  {
+   "at_ms": 30200,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "5 differences found",
+   "detail": {
+    "count": 5
+   },
+   "seq": 66
+  },
+  {
+   "at_ms": 31200,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Gap Analyst started",
+   "detail": {},
+   "seq": 67
+  },
+  {
+   "at_ms": 31900,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Method of charging",
+   "detail": {
+    "change": "RUN-002-C1"
+   },
+   "seq": 68
+  },
+  {
+   "at_ms": 32600,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update policy clause 3.2: Reminder content",
+   "detail": {
+    "change": "RUN-002-C2"
+   },
+   "seq": 69
+  },
+  {
+   "at_ms": 33300,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Reminder content",
+   "detail": {
+    "change": "RUN-002-C3"
+   },
+   "seq": 70
+  },
+  {
+   "at_ms": 33900,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "3 changes suggested, 0 gaps noted",
+   "detail": {
+    "changes": 3,
+    "gaps": 0
+   },
+   "seq": 71
+  },
+  {
+   "at_ms": 34700,
+   "stage": "done",
+   "agent": "C6",
+   "kind": "run_done",
+   "status": "done",
+   "message": "Analysis complete. The record is sealed.",
+   "detail": {},
+   "seq": 72
+  }
+ ]
+}

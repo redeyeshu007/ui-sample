@@ -1,0 +1,74 @@
+[
+ {
+  "draft_id": "RULE-MSE-COLLATERAL:v2",
+  "leg": "compliance",
+  "decision": "approved",
+  "by": "compliance",
+  "at": "2026-07-20T10:10:00+05:30",
+  "reason": "Limit matches paragraph 2."
+ },
+ {
+  "draft_id": "RULE-MSE-COLLATERAL:v2",
+  "leg": "risk",
+  "decision": "approved",
+  "by": "risk",
+  "at": "2026-07-21T14:25:00+05:30",
+  "reason": "Exposure stays within appetite."
+ },
+ {
+  "draft_id": "RULE-MSE-COLLATERAL:v2",
+  "leg": "it",
+  "decision": "approved",
+  "by": "it",
+  "at": "2026-07-22T16:40:00+05:30",
+  "reason": "Tested in the rule engine."
+ },
+ {
+  "draft_id": "RULE-MSE-PREPAY:v2",
+  "leg": "compliance",
+  "decision": "approved",
+  "by": "compliance",
+  "at": "2026-07-20T10:30:00+05:30",
+  "reason": "The charge is not allowed."
+ },
+ {
+  "draft_id": "RULE-MSE-PREPAY:v2",
+  "leg": "risk",
+  "decision": "approved",
+  "by": "risk",
+  "at": "2026-07-23T11:05:00+05:30",
+  "reason": "Small loss of fee income."
+ },
+ {
+  "draft_id": "RULE-MSE-PREPAY:v2",
+  "leg": "it",
+  "decision": "approved",
+  "by": "it",
+  "at": "2026-07-24T12:20:00+05:30",
+  "reason": "Tested in the rule engine."
+ },
+ {
+  "draft_id": "RULE-PENAL-METHOD:v2",
+  "leg": "compliance",
+  "decision": "approved",
+  "by": "compliance",
+  "at": "2026-08-28T09:45:00+05:30",
+  "reason": "Matches paragraph 2."
+ },
+ {
+  "draft_id": "RULE-PENAL-REMINDER:v2",
+  "leg": "compliance",
+  "decision": "approved",
+  "by": "compliance",
+  "at": "2026-08-28T10:05:00+05:30",
+  "reason": "Matches paragraph 6."
+ },
+ {
+  "draft_id": "RULE-PENAL-REMINDER:v2",
+  "leg": "risk",
+  "decision": "approved",
+  "by": "risk",
+  "at": "2026-08-31T15:30:00+05:30",
+  "reason": "No added risk."
+ }
+]

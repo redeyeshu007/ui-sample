@@ -1,0 +1,949 @@
+[
+ {
+  "id": "POL-MSME",
+  "name": "MSME Lending Policy",
+  "version": 3,
+  "status": "active",
+  "pages": 9,
+  "ocr_pages": 0,
+  "uploaded_at": "2026-06-02T10:14:00+05:30",
+  "uploaded_by": "admin",
+  "is_upload_sample": false,
+  "clauses": [
+   {
+    "id": "POL-MSME:4.1",
+    "number": "4.1",
+    "heading": "Who this policy covers",
+    "text": "This policy applies to every loan given to a micro or small enterprise, whether it is a term loan or a working capital limit.",
+    "page": 2
+   },
+   {
+    "id": "POL-MSME:4.2",
+    "number": "4.2",
+    "heading": "Collateral",
+    "text": "The Bank shall not ask for collateral on loans up to ₹10 lakh given to micro and small enterprises.",
+    "page": 3
+   },
+   {
+    "id": "POL-MSME:4.3",
+    "number": "4.3",
+    "heading": "Time to decide",
+    "text": "Applications up to ₹5 lakh shall be decided within 21 working days of receiving a complete application.",
+    "page": 3
+   },
+   {
+    "id": "POL-MSME:4.4",
+    "number": "4.4",
+    "heading": "Acknowledgement",
+    "text": "Every application, on paper or online, shall be acknowledged with a unique number.",
+    "page": 4
+   },
+   {
+    "id": "POL-MSME:5.1",
+    "number": "5.1",
+    "heading": "Prepayment",
+    "text": "No prepayment charge shall be collected on floating rate loans to micro and small enterprises.",
+    "page": 5
+   },
+   {
+    "id": "POL-MSME:5.2",
+    "number": "5.2",
+    "heading": "Review of limits",
+    "text": "Working capital limits shall be reviewed once every year by the branch.",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "POL-PENAL",
+  "name": "Penal Charges Policy",
+  "version": 2,
+  "status": "active",
+  "pages": 5,
+  "ocr_pages": 0,
+  "uploaded_at": "2026-06-11T15:32:00+05:30",
+  "uploaded_by": "admin",
+  "is_upload_sample": false,
+  "clauses": [
+   {
+    "id": "POL-PENAL:2.1",
+    "number": "2.1",
+    "heading": "Nature of the charge",
+    "text": "A breach of loan terms shall attract a penal charge. It shall not be added to the interest rate.",
+    "page": 1
+   },
+   {
+    "id": "POL-PENAL:2.2",
+    "number": "2.2",
+    "heading": "No capitalisation",
+    "text": "Penal charges shall not be added to the principal and shall not earn interest.",
+    "page": 2
+   },
+   {
+    "id": "POL-PENAL:2.3",
+    "number": "2.3",
+    "heading": "Fair treatment",
+    "text": "Penal charges for individual borrowers shall not exceed those for other borrowers for a similar breach.",
+    "page": 2
+   },
+   {
+    "id": "POL-PENAL:3.1",
+    "number": "3.1",
+    "heading": "Disclosure",
+    "text": "The amount and reason for penal charges shall appear in the loan agreement and on the website.",
+    "page": 3
+   },
+   {
+    "id": "POL-PENAL:3.2",
+    "number": "3.2",
+    "heading": "Reminders",
+    "text": "The branch shall tell the borrower the penal charge on request.",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "POL-KYC",
+  "name": "Customer Identification Policy",
+  "version": 5,
+  "status": "active",
+  "pages": 14,
+  "ocr_pages": 2,
+  "uploaded_at": "2026-06-19T11:05:00+05:30",
+  "uploaded_by": "admin",
+  "is_upload_sample": false,
+  "clauses": [
+   {
+    "id": "POL-KYC:6.1",
+    "number": "6.1",
+    "heading": "High risk customers",
+    "text": "Records of high risk customers shall be updated at least once every two years.",
+    "page": 6
+   },
+   {
+    "id": "POL-KYC:6.2",
+    "number": "6.2",
+    "heading": "Medium risk customers",
+    "text": "Records of medium risk customers shall be updated at least once every eight years.",
+    "page": 6
+   },
+   {
+    "id": "POL-KYC:6.3",
+    "number": "6.3",
+    "heading": "Low risk customers",
+    "text": "Records of low risk customers shall be updated at least once every ten years.",
+    "page": 7
+   },
+   {
+    "id": "POL-KYC:6.4",
+    "number": "6.4",
+    "heading": "How to update",
+    "text": "The customer shall visit the branch to update records, even when nothing has changed.",
+    "page": 8
+   },
+   {
+    "id": "POL-KYC:6.5",
+    "number": "6.5",
+    "heading": "Notices",
+    "text": "Two notices shall be sent to the customer before the due date.",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "POL-DIGITAL",
+  "name": "Digital Lending Policy",
+  "version": 1,
+  "status": "active",
+  "pages": 7,
+  "ocr_pages": 0,
+  "uploaded_at": "2026-07-06T09:48:00+05:30",
+  "uploaded_by": "admin",
+  "is_upload_sample": false,
+  "clauses": [
+   {
+    "id": "POL-DIGITAL:3.1",
+    "number": "3.1",
+    "heading": "Disbursal",
+    "text": "Loan money shall be paid only into the bank account of the borrower.",
+    "page": 2
+   },
+   {
+    "id": "POL-DIGITAL:3.2",
+    "number": "3.2",
+    "heading": "Cooling-off",
+    "text": "A borrower may exit a digital loan within one day by repaying the principal and the proportionate cost.",
+    "page": 3
+   },
+   {
+    "id": "POL-DIGITAL:3.4",
+    "number": "3.4",
+    "heading": "Credit limits",
+    "text": "A credit limit shall not be raised without the clear consent of the borrower.",
+    "page": 4
+   },
+   {
+    "id": "POL-DIGITAL:4.1",
+    "number": "4.1",
+    "heading": "Complaints",
+    "text": "A complaint about a digital loan shall be resolved within 30 days.",
+    "page": 5
+   },
+   {
+    "id": "POL-DIGITAL:4.3",
+    "number": "4.3",
+    "heading": "Data location",
+    "text": "Customer data shall be stored only on servers located in India.",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "POL-SAVINGS",
+  "name": "Savings Account Service Policy",
+  "version": 4,
+  "status": "active",
+  "pages": 6,
+  "ocr_pages": 1,
+  "uploaded_at": "2026-07-22T16:20:00+05:30",
+  "uploaded_by": "admin",
+  "is_upload_sample": false,
+  "clauses": [
+   {
+    "id": "POL-SAVINGS:5.1",
+    "number": "5.1",
+    "heading": "Notice of shortfall",
+    "text": "The Bank shall tell the customer by message, e-mail or letter when the balance falls below the minimum.",
+    "page": 3
+   },
+   {
+    "id": "POL-SAVINGS:5.2",
+    "number": "5.2",
+    "heading": "Time to restore",
+    "text": "The customer shall have one month from the notice to restore the balance before any charge.",
+    "page": 3
+   },
+   {
+    "id": "POL-SAVINGS:5.3",
+    "number": "5.3",
+    "heading": "Size of the charge",
+    "text": "The charge shall be a fixed percentage of the shortfall.",
+    "page": 4
+   },
+   {
+    "id": "POL-SAVINGS:5.4",
+    "number": "5.4",
+    "heading": "No negative balance",
+    "text": "A charge for a low balance shall not make the account balance negative.",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "POL-COMP",
+  "name": "Customer Compensation Policy",
+  "version": 1,
+  "status": "active",
+  "pages": 4,
+  "ocr_pages": 1,
+  "uploaded_at": null,
+  "uploaded_by": null,
+  "is_upload_sample": true,
+  "clauses": [
+   {
+    "id": "POL-COMP:1",
+    "number": "1",
+    "heading": "Purpose",
+    "text": "This policy sets out how the Bank returns money and pays compensation when a digital payment fails.",
+    "page": 1
+   },
+   {
+    "id": "POL-COMP:2",
+    "number": "2",
+    "heading": "Who is covered",
+    "text": "It covers every customer who holds a savings, current or prepaid account with the Bank.",
+    "page": 1
+   },
+   {
+    "id": "POL-COMP:3",
+    "number": "3",
+    "heading": "Failed cash withdrawals",
+    "text": "When a cash withdrawal at a machine fails and the account is debited, the Bank shall return the money within five days of the transaction.",
+    "page": 1
+   },
+   {
+    "id": "POL-COMP:4",
+    "number": "4",
+    "heading": "Failed instant transfers",
+    "text": "When an instant transfer is debited but not credited to the receiver, the Bank shall return the money by the end of the next day.",
+    "page": 2
+   },
+   {
+    "id": "POL-COMP:5",
+    "number": "5",
+    "heading": "Amount of compensation",
+    "text": "The Bank shall pay the customer ₹50 for each day of delay beyond the time allowed.",
+    "page": 2
+   },
+   {
+    "id": "POL-COMP:6",
+    "number": "6",
+    "heading": "When compensation is paid",
+    "text": "Compensation shall be paid after the customer makes a claim and the branch has checked it.",
+    "page": 2
+   },
+   {
+    "id": "POL-COMP:7",
+    "number": "7",
+    "heading": "Failure at another bank",
+    "text": "Where the delay is caused by another bank, the customer shall be directed to that bank for compensation.",
+    "page": 3
+   },
+   {
+    "id": "POL-COMP:8",
+    "number": "8",
+    "heading": "Records",
+    "text": "The Bank shall keep a record of each failed transaction and each payment of compensation for five years.",
+    "page": 3
+   },
+   {
+    "id": "POL-COMP:9",
+    "number": "9",
+    "heading": "Staff training",
+    "text": "Branch staff shall be trained once a year on handling failed transactions.",
+    "page": 3
+   },
+   {
+    "id": "POL-COMP:10",
+    "number": "10",
+    "heading": "Complaints",
+    "text": "A customer who is not satisfied may write to the grievance officer of the Bank.",
+    "page": 4
+   },
+   {
+    "id": "POL-COMP:11",
+    "number": "11",
+    "heading": "Review",
+    "text": "This policy shall be reviewed by the Board once every year.",
+    "page": 4
+   }
+  ],
+  "pdf": "pdf/POLICY-COMP.pdf",
+  "pdf_bytes": 161150,
+  "page_details": [
+   {
+    "page": 1,
+    "method": "direct",
+    "confidence": null,
+    "image": "pages/POLICY-COMP/1.jpg",
+    "text": "SPECIMEN BANK POLICY  ·  Version 1\nCustomer Compensation Policy\nFor demonstration only\n1. Purpose\nThis policy sets out how the Bank returns money and pays compensation when a digital payment fails.\n2. Who is covered\nIt covers every customer who holds a savings, current or prepaid account with the Bank.\n3. Failed cash withdrawals\nWhen a cash withdrawal at a machine fails and the account is debited, the Bank shall return the money within five days of the transaction."
+   },
+   {
+    "page": 2,
+    "method": "direct",
+    "confidence": null,
+    "image": "pages/POLICY-COMP/2.jpg",
+    "text": "4. Failed instant transfers\nWhen an instant transfer is debited but not credited to the receiver, the Bank shall return the money by the end of the next day.\n5. Amount of compensation\nThe Bank shall pay the customer ₹50 for each day of delay beyond the time allowed.\n6. When compensation is paid\nCompensation shall be paid after the customer makes a claim and the branch has checked it."
+   },
+   {
+    "page": 3,
+    "method": "ocr",
+    "confidence": 0.93,
+    "image": "pages/POLICY-COMP/3.jpg",
+    "text": "7. Failure at another bank\nWhere the delay is caused by another bank, the customer shall be directed to that bank for compensation.\n8. Records\nThe Bank shall keep a record of each failed transaction and each payment of compensation for five years.\n9. Staff training\nBranch staff shall be trained once a year on handling failed transactions."
+   },
+   {
+    "page": 4,
+    "method": "direct",
+    "confidence": null,
+    "image": "pages/POLICY-COMP/4.jpg",
+    "text": "10. Complaints\nA customer who is not satisfied may write to the grievance officer of the Bank.\n11. Review\nThis policy shall be reviewed by the Board once every year."
+   }
+  ],
+  "upload_events": [
+   {
+    "at_ms": 0,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "upload_received",
+    "status": "started",
+    "message": "Policy received",
+    "detail": {},
+    "seq": 1
+   },
+   {
+    "at_ms": 600,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "page_started",
+    "status": "started",
+    "message": "Page 1: reading the text directly",
+    "detail": {
+     "page": 1,
+     "method": "direct"
+    },
+    "seq": 2
+   },
+   {
+    "at_ms": 860,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 1: line group 1 of 9 read",
+    "detail": {
+     "page": 1,
+     "paragraph": 0
+    },
+    "seq": 3
+   },
+   {
+    "at_ms": 1120,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 1: line group 2 of 9 read",
+    "detail": {
+     "page": 1,
+     "paragraph": 1
+    },
+    "seq": 4
+   },
+   {
+    "at_ms": 1380,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 1: line group 3 of 9 read",
+    "detail": {
+     "page": 1,
+     "paragraph": 2
+    },
+    "seq": 5
+   },
+   {
+    "at_ms": 1640,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 1: line group 4 of 9 read",
+    "detail": {
+     "page": 1,
+     "paragraph": 3
+    },
+    "seq": 6
+   },
+   {
+    "at_ms": 1900,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 1: line group 5 of 9 read",
+    "detail": {
+     "page": 1,
+     "paragraph": 4
+    },
+    "seq": 7
+   },
+   {
+    "at_ms": 2160,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 1: line group 6 of 9 read",
+    "detail": {
+     "page": 1,
+     "paragraph": 5
+    },
+    "seq": 8
+   },
+   {
+    "at_ms": 2420,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 1: line group 7 of 9 read",
+    "detail": {
+     "page": 1,
+     "paragraph": 6
+    },
+    "seq": 9
+   },
+   {
+    "at_ms": 2680,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 1: line group 8 of 9 read",
+    "detail": {
+     "page": 1,
+     "paragraph": 7
+    },
+    "seq": 10
+   },
+   {
+    "at_ms": 2940,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 1: line group 9 of 9 read",
+    "detail": {
+     "page": 1,
+     "paragraph": 8
+    },
+    "seq": 11
+   },
+   {
+    "at_ms": 3200,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "page_done",
+    "status": "done",
+    "message": "Page 1 read",
+    "detail": {
+     "page": 1,
+     "confidence": null
+    },
+    "seq": 12
+   },
+   {
+    "at_ms": 3750,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 1: Purpose",
+    "detail": {
+     "clause": "POL-COMP:1"
+    },
+    "seq": 13
+   },
+   {
+    "at_ms": 4300,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 2: Who is covered",
+    "detail": {
+     "clause": "POL-COMP:2"
+    },
+    "seq": 14
+   },
+   {
+    "at_ms": 4850,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 3: Failed cash withdrawals",
+    "detail": {
+     "clause": "POL-COMP:3"
+    },
+    "seq": 15
+   },
+   {
+    "at_ms": 5200,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "page_started",
+    "status": "started",
+    "message": "Page 2: reading the text directly",
+    "detail": {
+     "page": 2,
+     "method": "direct"
+    },
+    "seq": 16
+   },
+   {
+    "at_ms": 5571,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 2: line group 1 of 6 read",
+    "detail": {
+     "page": 2,
+     "paragraph": 0
+    },
+    "seq": 17
+   },
+   {
+    "at_ms": 5942,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 2: line group 2 of 6 read",
+    "detail": {
+     "page": 2,
+     "paragraph": 1
+    },
+    "seq": 18
+   },
+   {
+    "at_ms": 6314,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 2: line group 3 of 6 read",
+    "detail": {
+     "page": 2,
+     "paragraph": 2
+    },
+    "seq": 19
+   },
+   {
+    "at_ms": 6685,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 2: line group 4 of 6 read",
+    "detail": {
+     "page": 2,
+     "paragraph": 3
+    },
+    "seq": 20
+   },
+   {
+    "at_ms": 7057,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 2: line group 5 of 6 read",
+    "detail": {
+     "page": 2,
+     "paragraph": 4
+    },
+    "seq": 21
+   },
+   {
+    "at_ms": 7428,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 2: line group 6 of 6 read",
+    "detail": {
+     "page": 2,
+     "paragraph": 5
+    },
+    "seq": 22
+   },
+   {
+    "at_ms": 7800,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "page_done",
+    "status": "done",
+    "message": "Page 2 read",
+    "detail": {
+     "page": 2,
+     "confidence": null
+    },
+    "seq": 23
+   },
+   {
+    "at_ms": 8350,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 4: Failed instant transfers",
+    "detail": {
+     "clause": "POL-COMP:4"
+    },
+    "seq": 24
+   },
+   {
+    "at_ms": 8900,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 5: Amount of compensation",
+    "detail": {
+     "clause": "POL-COMP:5"
+    },
+    "seq": 25
+   },
+   {
+    "at_ms": 9450,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 6: When compensation is paid",
+    "detail": {
+     "clause": "POL-COMP:6"
+    },
+    "seq": 26
+   },
+   {
+    "at_ms": 9800,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "page_started",
+    "status": "started",
+    "message": "Page 3: scanned, reading with OCR",
+    "detail": {
+     "page": 3,
+     "method": "ocr"
+    },
+    "seq": 27
+   },
+   {
+    "at_ms": 10542,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 3: line group 1 of 6 read",
+    "detail": {
+     "page": 3,
+     "paragraph": 0
+    },
+    "seq": 28
+   },
+   {
+    "at_ms": 11285,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 3: line group 2 of 6 read",
+    "detail": {
+     "page": 3,
+     "paragraph": 1
+    },
+    "seq": 29
+   },
+   {
+    "at_ms": 12028,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 3: line group 3 of 6 read",
+    "detail": {
+     "page": 3,
+     "paragraph": 2
+    },
+    "seq": 30
+   },
+   {
+    "at_ms": 12771,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 3: line group 4 of 6 read",
+    "detail": {
+     "page": 3,
+     "paragraph": 3
+    },
+    "seq": 31
+   },
+   {
+    "at_ms": 13514,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 3: line group 5 of 6 read",
+    "detail": {
+     "page": 3,
+     "paragraph": 4
+    },
+    "seq": 32
+   },
+   {
+    "at_ms": 14257,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 3: line group 6 of 6 read",
+    "detail": {
+     "page": 3,
+     "paragraph": 5
+    },
+    "seq": 33
+   },
+   {
+    "at_ms": 15000,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "page_done",
+    "status": "done",
+    "message": "Page 3 read, confidence 0.93",
+    "detail": {
+     "page": 3,
+     "confidence": 0.93
+    },
+    "seq": 34
+   },
+   {
+    "at_ms": 15550,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 7: Failure at another bank",
+    "detail": {
+     "clause": "POL-COMP:7"
+    },
+    "seq": 35
+   },
+   {
+    "at_ms": 16100,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 8: Records",
+    "detail": {
+     "clause": "POL-COMP:8"
+    },
+    "seq": 36
+   },
+   {
+    "at_ms": 16650,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 9: Staff training",
+    "detail": {
+     "clause": "POL-COMP:9"
+    },
+    "seq": 37
+   },
+   {
+    "at_ms": 17000,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "page_started",
+    "status": "started",
+    "message": "Page 4: reading the text directly",
+    "detail": {
+     "page": 4,
+     "method": "direct"
+    },
+    "seq": 38
+   },
+   {
+    "at_ms": 17520,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 4: line group 1 of 4 read",
+    "detail": {
+     "page": 4,
+     "paragraph": 0
+    },
+    "seq": 39
+   },
+   {
+    "at_ms": 18040,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 4: line group 2 of 4 read",
+    "detail": {
+     "page": 4,
+     "paragraph": 1
+    },
+    "seq": 40
+   },
+   {
+    "at_ms": 18560,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 4: line group 3 of 4 read",
+    "detail": {
+     "page": 4,
+     "paragraph": 2
+    },
+    "seq": 41
+   },
+   {
+    "at_ms": 19080,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "text_read",
+    "status": "progress",
+    "message": "Page 4: line group 4 of 4 read",
+    "detail": {
+     "page": 4,
+     "paragraph": 3
+    },
+    "seq": 42
+   },
+   {
+    "at_ms": 19600,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "page_done",
+    "status": "done",
+    "message": "Page 4 read",
+    "detail": {
+     "page": 4,
+     "confidence": null
+    },
+    "seq": 43
+   },
+   {
+    "at_ms": 20150,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 10: Complaints",
+    "detail": {
+     "clause": "POL-COMP:10"
+    },
+    "seq": 44
+   },
+   {
+    "at_ms": 20700,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "clause_found",
+    "status": "progress",
+    "message": "Clause 11: Review",
+    "detail": {
+     "clause": "POL-COMP:11"
+    },
+    "seq": 45
+   },
+   {
+    "at_ms": 21650,
+    "stage": "policy",
+    "agent": "reader",
+    "kind": "policy_done",
+    "status": "done",
+    "message": "Policy ready with 11 clauses",
+    "detail": {
+     "clauses": 11
+    },
+    "seq": 46
+   }
+  ]
+ }
+]

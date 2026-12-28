@@ -1,0 +1,85 @@
+{
+ "accounts": [
+  {
+   "role": "admin",
+   "name": "Arun Mehta",
+   "role_label": "Admin",
+   "email": "admin@demo.example",
+   "initials": "AM"
+  },
+  {
+   "role": "analyst",
+   "name": "Nila Raman",
+   "role_label": "Analyst",
+   "email": "analyst@demo.example",
+   "initials": "NR"
+  },
+  {
+   "role": "approver",
+   "name": "Farah Khan",
+   "role_label": "Approver",
+   "email": "approver@demo.example",
+   "initials": "FK"
+  },
+  {
+   "role": "compliance",
+   "name": "Joseph Dias",
+   "role_label": "Compliance",
+   "email": "compliance@demo.example",
+   "initials": "JD"
+  },
+  {
+   "role": "risk",
+   "name": "Kavya Iyer",
+   "role_label": "Risk",
+   "email": "risk@demo.example",
+   "initials": "KI"
+  },
+  {
+   "role": "it",
+   "name": "Rohan Das",
+   "role_label": "IT",
+   "email": "it@demo.example",
+   "initials": "RD"
+  },
+  {
+   "role": "viewer",
+   "name": "Meera Nair",
+   "role_label": "Viewer",
+   "email": "viewer@demo.example",
+   "initials": "MN"
+  }
+ ],
+ "borrowers": [
+  {
+   "id": "CUST-201",
+   "name": "Sri Lakshmi Tailors",
+   "segment": "micro",
+   "in_rollout": true
+  },
+  {
+   "id": "CUST-202",
+   "name": "Coastal Print Works",
+   "segment": "small",
+   "in_rollout": false
+  },
+  {
+   "id": "CUST-203",
+   "name": "Green Leaf Traders",
+   "segment": "micro",
+   "in_rollout": false
+  },
+  {
+   "id": "CUST-204",
+   "name": "Anbu Auto Parts",
+   "segment": "small",
+   "in_rollout": true
+  },
+  {
+   "id": "CUST-205",
+   "name": "Harbour Foods",
+   "segment": "medium",
+   "in_rollout": false
+  }
+ ]
+}

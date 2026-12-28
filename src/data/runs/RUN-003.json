@@ -1,0 +1,2036 @@
+{
+ "id": "RUN-003",
+ "circular_id": "CIR-2026-027",
+ "title": "Periodic Updating of Customer Identification Records",
+ "issued_on": "2026-09-14",
+ "about": "Every page is a scan, and the readers disagree three times",
+ "playable_live": false,
+ "status": "succeeded",
+ "started_by": "analyst",
+ "started_at": "2026-09-18T11:40:00+05:30",
+ "page_count": 6,
+ "ocr_pages": 6,
+ "pdf": "pdf/CIR-2026-027.pdf",
+ "pdf_bytes": 451259,
+ "policy_id": "POL-KYC",
+ "policy_version": 5,
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "confidence": 0.96,
+   "image": "pages/CIR-2026-027/1.jpg",
+   "text": "SPECIMEN CIRCULAR  ·  CIR-2026-027\nPeriodic Updating of Customer Identification Records\nIssued on 14 September 2026\n1. Scope\nThese instructions apply to all existing customers of the bank, in every branch and on every digital channel."
+  },
+  {
+   "page": 2,
+   "method": "ocr",
+   "confidence": 0.95,
+   "image": "pages/CIR-2026-027/2.jpg",
+   "text": "2. High risk customers\nRecords of high risk customers shall be updated at least once every two years.\n3. Medium risk customers\nRecords of medium risk customers shall be updated at least once every eight years.\n4. Low risk customers\nRecords of low risk customers shall be updated at least once every ten years."
+  },
+  {
+   "page": 3,
+   "method": "ocr",
+   "confidence": 0.95,
+   "image": "pages/CIR-2026-027/3.jpg",
+   "text": "5. No change in information\nWhere there is no change in the information of the customer, a self-declaration sent through a registered channel shall be sufficient."
+  },
+  {
+   "page": 4,
+   "method": "ocr",
+   "confidence": 0.93,
+   "image": "pages/CIR-2026-027/4.jpg",
+   "text": "6. Advance notices\nThe bank shall send at least three notices to the customer before the date on which the update is due."
+  },
+  {
+   "page": 5,
+   "method": "ocr",
+   "confidence": 0.88,
+   "image": "pages/CIR-2026-027/5.jpg",
+   "text": "7. Restriction of accounts\nThe bank shall not restrict operations in the account until 30 days have passed after the third notice."
+  },
+  {
+   "page": 6,
+   "method": "ocr",
+   "confidence": 0.92,
+   "image": "pages/CIR-2026-027/6.jpg",
+   "text": "8. Video-based identification\nBanks may offer video-based identification for updating records, subject to the safeguards in the annex."
+  }
+ ],
+ "clauses": [
+  {
+   "number": "1",
+   "heading": "Scope",
+   "text": "These instructions apply to all existing customers of the bank, in every branch and on every digital channel.",
+   "page": 1
+  },
+  {
+   "number": "2",
+   "heading": "High risk customers",
+   "text": "Records of high risk customers shall be updated at least once every two years.",
+   "page": 2
+  },
+  {
+   "number": "3",
+   "heading": "Medium risk customers",
+   "text": "Records of medium risk customers shall be updated at least once every eight years.",
+   "page": 2
+  },
+  {
+   "number": "4",
+   "heading": "Low risk customers",
+   "text": "Records of low risk customers shall be updated at least once every ten years.",
+   "page": 2
+  },
+  {
+   "number": "5",
+   "heading": "No change in information",
+   "text": "Where there is no change in the information of the customer, a self-declaration sent through a registered channel shall be sufficient.",
+   "page": 3
+  },
+  {
+   "number": "6",
+   "heading": "Advance notices",
+   "text": "The bank shall send at least three notices to the customer before the date on which the update is due.",
+   "page": 4
+  },
+  {
+   "number": "7",
+   "heading": "Restriction of accounts",
+   "text": "The bank shall not restrict operations in the account until 30 days have passed after the third notice.",
+   "page": 5
+  },
+  {
+   "number": "8",
+   "heading": "Video-based identification",
+   "text": "Banks may offer video-based identification for updating records, subject to the safeguards in the annex.",
+   "page": 6
+  }
+ ],
+ "obligations": [
+  {
+   "id": "RUN-003-O1",
+   "title": "High risk period",
+   "requirement": "Update high risk customer records every two years",
+   "clause": "2",
+   "page": 2,
+   "quote": "at least once every two years",
+   "char_start": 71,
+   "char_end": 100,
+   "quote_boxes": [
+    {
+     "x": 0.7175,
+     "y": 0.1402,
+     "w": 0.162,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.1991,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "same",
+   "values": {
+    "circular": "2 years",
+    "policy": "2 years",
+    "rule": "2 years"
+   },
+   "policy_clause_id": "POL-KYC:6.1",
+   "rule_id": "RULE-KYC-HIGH",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "same",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-003-O2",
+   "title": "Medium risk period",
+   "requirement": "Update medium risk customer records every eight years",
+   "clause": "3",
+   "page": 2,
+   "quote": "at least once every eight years",
+   "char_start": 177,
+   "char_end": 208,
+   "quote_boxes": [
+    {
+     "x": 0.7609,
+     "y": 0.267,
+     "w": 0.0981,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.2961,
+     "w": 0.2803,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "8 years",
+    "policy": "8 years",
+    "rule": "10 years"
+   },
+   "policy_clause_id": "POL-KYC:6.2",
+   "rule_id": "RULE-KYC-MEDIUM",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "different",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-003-C1"
+   ]
+  },
+  {
+   "id": "RUN-003-O3",
+   "title": "Low risk period",
+   "requirement": "Update low risk customer records every ten years",
+   "clause": "4",
+   "page": 2,
+   "quote": "at least once every ten years",
+   "char_start": 279,
+   "char_end": 308,
+   "quote_boxes": [
+    {
+     "x": 0.7064,
+     "y": 0.3938,
+     "w": 0.162,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.4229,
+     "w": 0.1938,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "same",
+   "values": {
+    "circular": "10 years",
+    "policy": "10 years",
+    "rule": "10 years"
+   },
+   "policy_clause_id": "POL-KYC:6.3",
+   "rule_id": "RULE-KYC-LOW",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "same",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-003-O4",
+   "title": "Self-declaration",
+   "requirement": "Accept a self-declaration when nothing has changed",
+   "clause": "5",
+   "page": 3,
+   "quote": "a self-declaration sent through a registered channel shall be sufficient",
+   "char_start": 89,
+   "char_end": 161,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.7323,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1984,
+     "w": 0.1215,
+     "h": 0.0229
+    }
+   ],
+   "status": "disputed",
+   "result": "different",
+   "values": {
+    "circular": "Self-declaration is enough",
+    "policy": "Branch visit needed",
+    "rule": null
+   },
+   "policy_clause_id": "POL-KYC:6.4",
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "different",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "not_a_duty"
+   },
+   "debate": {
+    "advocate": "\"Shall be sufficient\" binds the bank. If a customer sends the declaration, the bank cannot demand anything more.",
+    "challenger": "The sentence describes what is enough. It does not say the bank must stop asking for a visit in cases of doubt.",
+    "ruling": "applies",
+    "confidence": 0.86,
+    "reason": "If the declaration is sufficient, a compulsory visit contradicts it. The bank must accept the declaration."
+   },
+   "change_ids": [
+    "RUN-003-C2"
+   ]
+  },
+  {
+   "id": "RUN-003-O5",
+   "title": "Number of notices",
+   "requirement": "Send at least three notices before the due date",
+   "clause": "6",
+   "page": 4,
+   "quote": "The bank shall send at least three notices to the customer",
+   "char_start": 19,
+   "char_end": 77,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.704,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "3 notices",
+    "policy": "2 notices",
+    "rule": "2 notices"
+   },
+   "policy_clause_id": "POL-KYC:6.5",
+   "rule_id": "RULE-KYC-NOTICE",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "different",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-003-C3",
+    "RUN-003-C4"
+   ]
+  },
+  {
+   "id": "RUN-003-O6",
+   "title": "Restriction of accounts",
+   "requirement": "Do not restrict an account until 30 days after the third notice",
+   "clause": "7",
+   "page": 5,
+   "quote": "The bank shall not restrict operations in the account until 30 days have passed after the third notice.",
+   "char_start": 27,
+   "char_end": 130,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.7384,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.4833,
+     "h": 0.0229
+    }
+   ],
+   "status": "disputed",
+   "result": "different",
+   "values": {
+    "circular": "30 days after third notice",
+    "policy": null,
+    "rule": "At once on the due date"
+   },
+   "policy_clause_id": null,
+   "rule_id": "RULE-KYC-RESTRICT",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "not_compared",
+     "reason": "No policy clause covers this"
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No policy clause covers this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "not_a_duty"
+   },
+   "debate": {
+    "advocate": "The words \"shall not restrict\" are a clear ban with a clear time limit. It affects every overdue account.",
+    "challenger": "The page was scanned and read with lower confidence, and the number of days could have been misread. The policy also says nothing on this.",
+    "ruling": "applies",
+    "confidence": 0.83,
+    "reason": "Both readings give 30 days, and the quote was found on the page. The ban applies."
+   },
+   "change_ids": [
+    "RUN-003-C5"
+   ]
+  },
+  {
+   "id": "RUN-003-O7",
+   "title": "Video identification",
+   "requirement": "Banks may offer video-based identification",
+   "clause": "8",
+   "page": 6,
+   "quote": "Banks may offer video-based identification for updating records",
+   "char_start": 30,
+   "char_end": 93,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.6752,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.101,
+     "h": 0.0229
+    }
+   ],
+   "status": "disputed",
+   "result": "no_duty",
+   "values": {
+    "circular": null,
+    "policy": null,
+    "rule": null
+   },
+   "policy_clause_id": null,
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "not_compared",
+     "reason": "The Adjudicator ruled that this is not a duty"
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "The Adjudicator ruled that this is not a duty"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "The Adjudicator ruled that this is not a duty"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "not_a_duty"
+   },
+   "debate": {
+    "advocate": "Customers will expect the channel once it is allowed, and the annex sets safeguards for it.",
+    "challenger": "The bank may offer it or not. The safeguards matter only if it does.",
+    "ruling": "does_not_apply",
+    "confidence": 0.94,
+    "reason": "This is a choice for the bank. It is noted, and it is not compared."
+   },
+   "change_ids": []
+  }
+ ],
+ "gaps": [],
+ "changes": [
+  {
+   "target": "rule",
+   "obligation_id": "RUN-003-O2",
+   "title": "Update live rule: Medium risk period",
+   "target_id": "RULE-KYC-MEDIUM",
+   "before": "10 years",
+   "after": "8 years",
+   "id": "RUN-003-C1",
+   "run_id": "RUN-003",
+   "reason": "The circular says \"at least once every eight years\".",
+   "proposed_condition": "risk is medium THEN update every 8 years",
+   "state": "approved"
+  },
+  {
+   "target": "policy",
+   "obligation_id": "RUN-003-O4",
+   "title": "Update policy clause 6.4: Self-declaration",
+   "target_id": "POL-KYC:6.4",
+   "before": "Branch visit needed",
+   "after": "Self-declaration is enough",
+   "id": "RUN-003-C2",
+   "run_id": "RUN-003",
+   "reason": "The circular says \"a self-declaration sent through a registered channel shall be sufficient\".",
+   "proposed_condition": null,
+   "state": "rejected"
+  },
+  {
+   "target": "policy",
+   "obligation_id": "RUN-003-O5",
+   "title": "Update policy clause 6.5: Number of notices",
+   "target_id": "POL-KYC:6.5",
+   "before": "2 notices",
+   "after": "3 notices",
+   "id": "RUN-003-C3",
+   "run_id": "RUN-003",
+   "reason": "The circular says \"The bank shall send at least three notices to the customer\".",
+   "proposed_condition": null,
+   "state": "approved"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-003-O5",
+   "title": "Update live rule: Number of notices",
+   "target_id": "RULE-KYC-NOTICE",
+   "before": "2 notices",
+   "after": "3 notices",
+   "id": "RUN-003-C4",
+   "run_id": "RUN-003",
+   "reason": "The circular says \"The bank shall send at least three notices to the customer\".",
+   "proposed_condition": "update is due THEN send 3 notices before the date",
+   "state": "approved"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-003-O6",
+   "title": "Update live rule: Restriction of accounts",
+   "target_id": "RULE-KYC-RESTRICT",
+   "before": "At once on the due date",
+   "after": "30 days after third notice",
+   "id": "RUN-003-C5",
+   "run_id": "RUN-003",
+   "reason": "The circular says \"The bank shall not restrict operations in the account until 30 days have passed after the third notice.\".",
+   "proposed_condition": "30 days have passed since the third notice THEN restrict the account",
+   "state": "approved"
+  }
+ ],
+ "counts": {
+  "obligations": 7,
+  "agreed": 4,
+  "disputed": 3,
+  "same": 2,
+  "different": 4,
+  "gaps": 0,
+  "no_duty": 1,
+  "differences": 6,
+  "changes": 5,
+  "pairs": {
+   "circular_policy": {
+    "same": 3,
+    "different": 2,
+    "not_compared": 2
+   },
+   "circular_rule": {
+    "same": 2,
+    "different": 3,
+    "not_compared": 2
+   },
+   "policy_rule": {
+    "same": 3,
+    "different": 1,
+    "not_compared": 3
+   }
+  }
+ },
+ "duration_s": 76,
+ "finished_at": "2026-09-18T11:41:16+05:30",
+ "events": [
+  {
+   "at_ms": 0,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "run_started",
+   "status": "started",
+   "message": "Analysis started",
+   "detail": {},
+   "seq": 1
+  },
+  {
+   "at_ms": 700,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "pages_total",
+   "status": "info",
+   "message": "6 pages to read",
+   "detail": {
+    "total": 6
+   },
+   "seq": 2
+  },
+  {
+   "at_ms": 1200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 1: scanned, reading with OCR",
+   "detail": {
+    "page": 1,
+    "method": "ocr"
+   },
+   "seq": 3
+  },
+  {
+   "at_ms": 1916,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 1 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 0
+   },
+   "seq": 4
+  },
+  {
+   "at_ms": 2633,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 2 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 1
+   },
+   "seq": 5
+  },
+  {
+   "at_ms": 3350,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 3 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 2
+   },
+   "seq": 6
+  },
+  {
+   "at_ms": 4066,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 4 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 3
+   },
+   "seq": 7
+  },
+  {
+   "at_ms": 4783,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 5 of 5 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 4
+   },
+   "seq": 8
+  },
+  {
+   "at_ms": 5500,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 1 read with OCR, confidence 0.96",
+   "detail": {
+    "page": 1,
+    "confidence": 0.96
+   },
+   "seq": 9
+  },
+  {
+   "at_ms": 5800,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 2: scanned, reading with OCR",
+   "detail": {
+    "page": 2,
+    "method": "ocr"
+   },
+   "seq": 10
+  },
+  {
+   "at_ms": 6414,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 1 of 6 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 0
+   },
+   "seq": 11
+  },
+  {
+   "at_ms": 7028,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 2 of 6 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 1
+   },
+   "seq": 12
+  },
+  {
+   "at_ms": 7642,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 3 of 6 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 2
+   },
+   "seq": 13
+  },
+  {
+   "at_ms": 8257,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 4 of 6 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 3
+   },
+   "seq": 14
+  },
+  {
+   "at_ms": 8871,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 5 of 6 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 4
+   },
+   "seq": 15
+  },
+  {
+   "at_ms": 9485,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 6 of 6 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 5
+   },
+   "seq": 16
+  },
+  {
+   "at_ms": 10100,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 2 read with OCR, confidence 0.95",
+   "detail": {
+    "page": 2,
+    "confidence": 0.95
+   },
+   "seq": 17
+  },
+  {
+   "at_ms": 10400,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 3: scanned, reading with OCR",
+   "detail": {
+    "page": 3,
+    "method": "ocr"
+   },
+   "seq": 18
+  },
+  {
+   "at_ms": 11833,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 1 of 2 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 0
+   },
+   "seq": 19
+  },
+  {
+   "at_ms": 13266,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 2 of 2 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 1
+   },
+   "seq": 20
+  },
+  {
+   "at_ms": 14700,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 3 read with OCR, confidence 0.95",
+   "detail": {
+    "page": 3,
+    "confidence": 0.95
+   },
+   "seq": 21
+  },
+  {
+   "at_ms": 15000,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 4: scanned, reading with OCR",
+   "detail": {
+    "page": 4,
+    "method": "ocr"
+   },
+   "seq": 22
+  },
+  {
+   "at_ms": 16433,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 1 of 2 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 0
+   },
+   "seq": 23
+  },
+  {
+   "at_ms": 17866,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 2 of 2 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 1
+   },
+   "seq": 24
+  },
+  {
+   "at_ms": 19300,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 4 read with OCR, confidence 0.93",
+   "detail": {
+    "page": 4,
+    "confidence": 0.93
+   },
+   "seq": 25
+  },
+  {
+   "at_ms": 19600,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 5: scanned, reading with OCR",
+   "detail": {
+    "page": 5,
+    "method": "ocr"
+   },
+   "seq": 26
+  },
+  {
+   "at_ms": 21033,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 1 of 2 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 0
+   },
+   "seq": 27
+  },
+  {
+   "at_ms": 22466,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 2 of 2 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 1
+   },
+   "seq": 28
+  },
+  {
+   "at_ms": 23900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 5 read with OCR, confidence 0.88",
+   "detail": {
+    "page": 5,
+    "confidence": 0.88
+   },
+   "seq": 29
+  },
+  {
+   "at_ms": 24200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 6: scanned, reading with OCR",
+   "detail": {
+    "page": 6,
+    "method": "ocr"
+   },
+   "seq": 30
+  },
+  {
+   "at_ms": 25633,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 6: line group 1 of 2 read",
+   "detail": {
+    "page": 6,
+    "paragraph": 0
+   },
+   "seq": 31
+  },
+  {
+   "at_ms": 27066,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 6: line group 2 of 2 read",
+   "detail": {
+    "page": 6,
+    "paragraph": 1
+   },
+   "seq": 32
+  },
+  {
+   "at_ms": 28500,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 6 read with OCR, confidence 0.92",
+   "detail": {
+    "page": 6,
+    "confidence": 0.92
+   },
+   "seq": 33
+  },
+  {
+   "at_ms": 28800,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "clauses_found",
+   "status": "done",
+   "message": "8 clauses found",
+   "detail": {
+    "clauses": 8
+   },
+   "seq": 34
+  },
+  {
+   "at_ms": 29300,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "read_done",
+   "status": "done",
+   "message": "OCR complete",
+   "detail": {
+    "pages": 6,
+    "clauses": 8
+   },
+   "seq": 35
+  },
+  {
+   "at_ms": 30700,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Extractor started",
+   "detail": {},
+   "seq": 36
+  },
+  {
+   "at_ms": 30700,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Verifier started. It does not see the answer of the Extractor.",
+   "detail": {},
+   "seq": 37
+  },
+  {
+   "at_ms": 32000,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: High risk period (clause 2)",
+   "detail": {
+    "obligation": "RUN-003-O1"
+   },
+   "seq": 38
+  },
+  {
+   "at_ms": 32650,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: High risk period (clause 2)",
+   "detail": {
+    "obligation": "RUN-003-O1"
+   },
+   "seq": 39
+  },
+  {
+   "at_ms": 33300,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Medium risk period (clause 3)",
+   "detail": {
+    "obligation": "RUN-003-O2"
+   },
+   "seq": 40
+  },
+  {
+   "at_ms": 34100,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Medium risk period (clause 3)",
+   "detail": {
+    "obligation": "RUN-003-O2"
+   },
+   "seq": 41
+  },
+  {
+   "at_ms": 34600,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Low risk period (clause 4)",
+   "detail": {
+    "obligation": "RUN-003-O3"
+   },
+   "seq": 42
+  },
+  {
+   "at_ms": 35550,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Low risk period (clause 4)",
+   "detail": {
+    "obligation": "RUN-003-O3"
+   },
+   "seq": 43
+  },
+  {
+   "at_ms": 35900,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Self-declaration (clause 5)",
+   "detail": {
+    "obligation": "RUN-003-O4"
+   },
+   "seq": 44
+  },
+  {
+   "at_ms": 37000,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Self-declaration (clause 5)",
+   "detail": {
+    "obligation": "RUN-003-O4"
+   },
+   "seq": 45
+  },
+  {
+   "at_ms": 37200,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Number of notices (clause 6)",
+   "detail": {
+    "obligation": "RUN-003-O5"
+   },
+   "seq": 46
+  },
+  {
+   "at_ms": 38450,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Number of notices (clause 6)",
+   "detail": {
+    "obligation": "RUN-003-O5"
+   },
+   "seq": 47
+  },
+  {
+   "at_ms": 38500,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Restriction of accounts (clause 7)",
+   "detail": {
+    "obligation": "RUN-003-O6"
+   },
+   "seq": 48
+  },
+  {
+   "at_ms": 39800,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Video identification (clause 8)",
+   "detail": {
+    "obligation": "RUN-003-O7"
+   },
+   "seq": 49
+  },
+  {
+   "at_ms": 39900,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Restriction of accounts (clause 7)",
+   "detail": {
+    "obligation": "RUN-003-O6"
+   },
+   "seq": 50
+  },
+  {
+   "at_ms": 40300,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Extractor finished with 7 items",
+   "detail": {
+    "count": 7
+   },
+   "seq": 51
+  },
+  {
+   "at_ms": 41350,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Video identification (clause 8)",
+   "detail": {
+    "obligation": "RUN-003-O7"
+   },
+   "seq": 52
+  },
+  {
+   "at_ms": 41850,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Verifier finished with 7 items",
+   "detail": {
+    "count": 7
+   },
+   "seq": 53
+  },
+  {
+   "at_ms": 42650,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Checking every quote against the page",
+   "detail": {},
+   "seq": 54
+  },
+  {
+   "at_ms": 43030,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 2: High risk period",
+   "detail": {
+    "obligation": "RUN-003-O1"
+   },
+   "seq": 55
+  },
+  {
+   "at_ms": 43410,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 2: Medium risk period",
+   "detail": {
+    "obligation": "RUN-003-O2"
+   },
+   "seq": 56
+  },
+  {
+   "at_ms": 43790,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 2: Low risk period",
+   "detail": {
+    "obligation": "RUN-003-O3"
+   },
+   "seq": 57
+  },
+  {
+   "at_ms": 44170,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 3: Self-declaration",
+   "detail": {
+    "obligation": "RUN-003-O4"
+   },
+   "seq": 58
+  },
+  {
+   "at_ms": 44550,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 4: Number of notices",
+   "detail": {
+    "obligation": "RUN-003-O5"
+   },
+   "seq": 59
+  },
+  {
+   "at_ms": 44930,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 5: Restriction of accounts",
+   "detail": {
+    "obligation": "RUN-003-O6"
+   },
+   "seq": 60
+  },
+  {
+   "at_ms": 45310,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 6: Video identification",
+   "detail": {
+    "obligation": "RUN-003-O7"
+   },
+   "seq": 61
+  },
+  {
+   "at_ms": 46010,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "readers_compared",
+   "status": "done",
+   "message": "4 agreed, 3 disputed",
+   "detail": {
+    "agreed": 4,
+    "disputed": 3
+   },
+   "seq": 62
+  },
+  {
+   "at_ms": 47110,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Advocate started",
+   "detail": {},
+   "seq": 63
+  },
+  {
+   "at_ms": 47410,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Arguing that it applies: Self-declaration",
+   "detail": {
+    "obligation": "RUN-003-O4"
+   },
+   "seq": 64
+  },
+  {
+   "at_ms": 49210,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Arguing that it applies: Restriction of accounts",
+   "detail": {
+    "obligation": "RUN-003-O6"
+   },
+   "seq": 65
+  },
+  {
+   "at_ms": 51010,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Arguing that it applies: Video identification",
+   "detail": {
+    "obligation": "RUN-003-O7"
+   },
+   "seq": 66
+  },
+  {
+   "at_ms": 51310,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Argument ready: Self-declaration",
+   "detail": {
+    "obligation": "RUN-003-O4"
+   },
+   "seq": 67
+  },
+  {
+   "at_ms": 51410,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Challenger started",
+   "detail": {},
+   "seq": 68
+  },
+  {
+   "at_ms": 51510,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Answering the Advocate: Self-declaration",
+   "detail": {
+    "obligation": "RUN-003-O4"
+   },
+   "seq": 69
+  },
+  {
+   "at_ms": 53110,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Argument ready: Restriction of accounts",
+   "detail": {
+    "obligation": "RUN-003-O6"
+   },
+   "seq": 70
+  },
+  {
+   "at_ms": 53310,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Answering the Advocate: Restriction of accounts",
+   "detail": {
+    "obligation": "RUN-003-O6"
+   },
+   "seq": 71
+  },
+  {
+   "at_ms": 54910,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Argument ready: Video identification",
+   "detail": {
+    "obligation": "RUN-003-O7"
+   },
+   "seq": 72
+  },
+  {
+   "at_ms": 54960,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Advocate finished",
+   "detail": {
+    "count": 3
+   },
+   "seq": 73
+  },
+  {
+   "at_ms": 55110,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Answering the Advocate: Video identification",
+   "detail": {
+    "obligation": "RUN-003-O7"
+   },
+   "seq": 74
+  },
+  {
+   "at_ms": 55410,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Reply ready: Self-declaration",
+   "detail": {
+    "obligation": "RUN-003-O4"
+   },
+   "seq": 75
+  },
+  {
+   "at_ms": 55460,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Adjudicator started",
+   "detail": {},
+   "seq": 76
+  },
+  {
+   "at_ms": 57210,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Reply ready: Restriction of accounts",
+   "detail": {
+    "obligation": "RUN-003-O6"
+   },
+   "seq": 77
+  },
+  {
+   "at_ms": 57310,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "ruling",
+   "status": "done",
+   "message": "Ruling: applies (Self-declaration)",
+   "detail": {
+    "obligation": "RUN-003-O4"
+   },
+   "seq": 78
+  },
+  {
+   "at_ms": 59010,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Reply ready: Video identification",
+   "detail": {
+    "obligation": "RUN-003-O7"
+   },
+   "seq": 79
+  },
+  {
+   "at_ms": 59060,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Challenger finished",
+   "detail": {
+    "count": 3
+   },
+   "seq": 80
+  },
+  {
+   "at_ms": 59110,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "ruling",
+   "status": "done",
+   "message": "Ruling: applies (Restriction of accounts)",
+   "detail": {
+    "obligation": "RUN-003-O6"
+   },
+   "seq": 81
+  },
+  {
+   "at_ms": 60910,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "ruling",
+   "status": "done",
+   "message": "Ruling: does not apply (Video identification)",
+   "detail": {
+    "obligation": "RUN-003-O7"
+   },
+   "seq": 82
+  },
+  {
+   "at_ms": 61010,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Adjudicator finished",
+   "detail": {
+    "count": 3
+   },
+   "seq": 83
+  },
+  {
+   "at_ms": 62210,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Comparing circular, policy and live rule",
+   "detail": {},
+   "seq": 84
+  },
+  {
+   "at_ms": 62540,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "High risk period, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-003-O1",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 85
+  },
+  {
+   "at_ms": 62870,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "High risk period, circular and live rule: same",
+   "detail": {
+    "obligation": "RUN-003-O1",
+    "pair": "circular_rule",
+    "result": "same"
+   },
+   "seq": 86
+  },
+  {
+   "at_ms": 63200,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "High risk period, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-003-O1",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 87
+  },
+  {
+   "at_ms": 63530,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Medium risk period, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-003-O2",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 88
+  },
+  {
+   "at_ms": 63860,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Medium risk period, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-003-O2",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 89
+  },
+  {
+   "at_ms": 64190,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Medium risk period, policy and live rule: different",
+   "detail": {
+    "obligation": "RUN-003-O2",
+    "pair": "policy_rule",
+    "result": "different"
+   },
+   "seq": 90
+  },
+  {
+   "at_ms": 64520,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Low risk period, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-003-O3",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 91
+  },
+  {
+   "at_ms": 64850,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Low risk period, circular and live rule: same",
+   "detail": {
+    "obligation": "RUN-003-O3",
+    "pair": "circular_rule",
+    "result": "same"
+   },
+   "seq": 92
+  },
+  {
+   "at_ms": 65180,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Low risk period, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-003-O3",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 93
+  },
+  {
+   "at_ms": 65510,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Self-declaration, circular and policy: different",
+   "detail": {
+    "obligation": "RUN-003-O4",
+    "pair": "circular_policy",
+    "result": "different"
+   },
+   "seq": 94
+  },
+  {
+   "at_ms": 65840,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Self-declaration, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-003-O4",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 95
+  },
+  {
+   "at_ms": 66170,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Self-declaration, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-003-O4",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 96
+  },
+  {
+   "at_ms": 66500,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Number of notices, circular and policy: different",
+   "detail": {
+    "obligation": "RUN-003-O5",
+    "pair": "circular_policy",
+    "result": "different"
+   },
+   "seq": 97
+  },
+  {
+   "at_ms": 66830,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Number of notices, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-003-O5",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 98
+  },
+  {
+   "at_ms": 67160,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Number of notices, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-003-O5",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 99
+  },
+  {
+   "at_ms": 67490,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Restriction of accounts, circular and policy: not compared",
+   "detail": {
+    "obligation": "RUN-003-O6",
+    "pair": "circular_policy",
+    "result": "not_compared"
+   },
+   "seq": 100
+  },
+  {
+   "at_ms": 67820,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Restriction of accounts, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-003-O6",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 101
+  },
+  {
+   "at_ms": 68150,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Restriction of accounts, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-003-O6",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 102
+  },
+  {
+   "at_ms": 68480,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Video identification, circular and policy: not compared",
+   "detail": {
+    "obligation": "RUN-003-O7",
+    "pair": "circular_policy",
+    "result": "not_compared"
+   },
+   "seq": 103
+  },
+  {
+   "at_ms": 68810,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Video identification, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-003-O7",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 104
+  },
+  {
+   "at_ms": 69140,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Video identification, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-003-O7",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 105
+  },
+  {
+   "at_ms": 69640,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "6 differences found",
+   "detail": {
+    "count": 6
+   },
+   "seq": 106
+  },
+  {
+   "at_ms": 70640,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Gap Analyst started",
+   "detail": {},
+   "seq": 107
+  },
+  {
+   "at_ms": 71340,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Medium risk period",
+   "detail": {
+    "change": "RUN-003-C1"
+   },
+   "seq": 108
+  },
+  {
+   "at_ms": 72040,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update policy clause 6.4: Self-declaration",
+   "detail": {
+    "change": "RUN-003-C2"
+   },
+   "seq": 109
+  },
+  {
+   "at_ms": 72740,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update policy clause 6.5: Number of notices",
+   "detail": {
+    "change": "RUN-003-C3"
+   },
+   "seq": 110
+  },
+  {
+   "at_ms": 73440,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Number of notices",
+   "detail": {
+    "change": "RUN-003-C4"
+   },
+   "seq": 111
+  },
+  {
+   "at_ms": 74140,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Restriction of accounts",
+   "detail": {
+    "change": "RUN-003-C5"
+   },
+   "seq": 112
+  },
+  {
+   "at_ms": 74740,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "5 changes suggested, 0 gaps noted",
+   "detail": {
+    "changes": 5,
+    "gaps": 0
+   },
+   "seq": 113
+  },
+  {
+   "at_ms": 75540,
+   "stage": "done",
+   "agent": "C6",
+   "kind": "run_done",
+   "status": "done",
+   "message": "Analysis complete. The record is sealed.",
+   "detail": {},
+   "seq": 114
+  }
+ ]
+}

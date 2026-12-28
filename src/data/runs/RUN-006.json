@@ -1,0 +1,1982 @@
+{
+ "id": "RUN-006",
+ "circular_id": "CIR-2026-044",
+ "title": "Failed Digital Payments and Customer Compensation",
+ "issued_on": "2026-12-21",
+ "about": "The run played live with the sample circular",
+ "playable_live": true,
+ "status": "succeeded",
+ "started_by": "analyst",
+ "started_at": null,
+ "page_count": 5,
+ "ocr_pages": 2,
+ "pdf": "pdf/CIR-2026-044.pdf",
+ "pdf_bytes": 226521,
+ "policy_id": "POL-COMP",
+ "policy_version": 1,
+ "pages": [
+  {
+   "page": 1,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-044/1.jpg",
+   "text": "SPECIMEN CIRCULAR  ·  CIR-2026-044\nFailed Digital Payments and Customer Compensation\nIssued on 21 December 2026\n1. Purpose\nThis circular sets one standard for returning money to customers when a digital payment fails and for paying them for the delay.\n2. Failed cash withdrawals\nWhere the account is debited but cash is not paid by the machine, the bank shall return the amount within five days of the transaction."
+  },
+  {
+   "page": 2,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-044/2.jpg",
+   "text": "3. Failed instant transfers\nWhere the account is debited but the receiver is not credited, the bank shall return the amount by the end of the next day."
+  },
+  {
+   "page": 3,
+   "method": "ocr",
+   "confidence": 0.95,
+   "image": "pages/CIR-2026-044/3.jpg",
+   "text": "4. Amount of compensation\nFor each day of delay beyond the time allowed, the bank shall pay the customer compensation of ₹100.\n5. Payment without a claim\nThe compensation shall be credited to the account of the customer without waiting for a complaint or a claim."
+  },
+  {
+   "page": 4,
+   "method": "ocr",
+   "confidence": 0.92,
+   "image": "pages/CIR-2026-044/4.jpg",
+   "text": "6. Delay caused by another bank\nWhere the delay is caused by another bank, the bank of the customer shall first pay the compensation and may recover it later."
+  },
+  {
+   "page": 5,
+   "method": "direct",
+   "confidence": null,
+   "image": "pages/CIR-2026-044/5.jpg",
+   "text": "7. Shorter timelines\nBanks may set timelines that are shorter than those in this circular.\n8. Display\nThe bank shall display these timelines and the compensation payable at its branches and on its website."
+  }
+ ],
+ "clauses": [
+  {
+   "number": "1",
+   "heading": "Purpose",
+   "text": "This circular sets one standard for returning money to customers when a digital payment fails and for paying them for the delay.",
+   "page": 1
+  },
+  {
+   "number": "2",
+   "heading": "Failed cash withdrawals",
+   "text": "Where the account is debited but cash is not paid by the machine, the bank shall return the amount within five days of the transaction.",
+   "page": 1
+  },
+  {
+   "number": "3",
+   "heading": "Failed instant transfers",
+   "text": "Where the account is debited but the receiver is not credited, the bank shall return the amount by the end of the next day.",
+   "page": 2
+  },
+  {
+   "number": "4",
+   "heading": "Amount of compensation",
+   "text": "For each day of delay beyond the time allowed, the bank shall pay the customer compensation of ₹100.",
+   "page": 3
+  },
+  {
+   "number": "5",
+   "heading": "Payment without a claim",
+   "text": "The compensation shall be credited to the account of the customer without waiting for a complaint or a claim.",
+   "page": 3
+  },
+  {
+   "number": "6",
+   "heading": "Delay caused by another bank",
+   "text": "Where the delay is caused by another bank, the bank of the customer shall first pay the compensation and may recover it later.",
+   "page": 4
+  },
+  {
+   "number": "7",
+   "heading": "Shorter timelines",
+   "text": "Banks may set timelines that are shorter than those in this circular.",
+   "page": 5
+  },
+  {
+   "number": "8",
+   "heading": "Display",
+   "text": "The bank shall display these timelines and the compensation payable at its branches and on its website.",
+   "page": 5
+  }
+ ],
+ "obligations": [
+  {
+   "id": "RUN-006-O1",
+   "title": "Failed cash withdrawals",
+   "requirement": "Return money from a failed cash withdrawal within five days",
+   "clause": "2",
+   "page": 1,
+   "quote": "the bank shall return the amount within five days of the transaction",
+   "char_start": 345,
+   "char_end": 413,
+   "quote_boxes": [
+    {
+     "x": 0.249,
+     "y": 0.4344,
+     "w": 0.6315,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.4635,
+     "w": 0.1916,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "5 days",
+    "policy": "5 days",
+    "rule": "7 days"
+   },
+   "policy_clause_id": "POL-COMP:3",
+   "rule_id": "RULE-PAY-ATM",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "different",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-006-C1"
+   ]
+  },
+  {
+   "id": "RUN-006-O2",
+   "title": "Failed instant transfers",
+   "requirement": "Return money from a failed instant transfer by the next day",
+   "clause": "3",
+   "page": 2,
+   "quote": "the bank shall return the amount by the end of the next day",
+   "char_start": 91,
+   "char_end": 150,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.7248,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "same",
+   "values": {
+    "circular": "Next day",
+    "policy": "Next day",
+    "rule": "Next day"
+   },
+   "policy_clause_id": "POL-COMP:4",
+   "rule_id": "RULE-PAY-INSTANT",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "same",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "same",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  },
+  {
+   "id": "RUN-006-O3",
+   "title": "Amount of compensation",
+   "requirement": "Pay ₹100 for each day of delay",
+   "clause": "4",
+   "page": 3,
+   "quote": "the bank shall pay the customer compensation of ₹100",
+   "char_start": 73,
+   "char_end": 125,
+   "quote_boxes": [
+    {
+     "x": 0.7055,
+     "y": 0.1402,
+     "w": 0.1784,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.4889,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "₹100 a day",
+    "policy": "₹50 a day",
+    "rule": "₹50 a day"
+   },
+   "policy_clause_id": "POL-COMP:5",
+   "rule_id": "RULE-PAY-AMOUNT",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "different",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-006-C2",
+    "RUN-006-C3"
+   ]
+  },
+  {
+   "id": "RUN-006-O4",
+   "title": "Payment without a claim",
+   "requirement": "Pay compensation without waiting for a claim",
+   "clause": "5",
+   "page": 3,
+   "quote": "without waiting for a complaint or a claim",
+   "char_start": 220,
+   "char_end": 262,
+   "quote_boxes": [
+    {
+     "x": 0.2518,
+     "y": 0.2961,
+     "w": 0.5129,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "different",
+   "values": {
+    "circular": "No claim needed",
+    "policy": "After a claim",
+    "rule": "After a claim"
+   },
+   "policy_clause_id": "POL-COMP:6",
+   "rule_id": "RULE-PAY-AMOUNT",
+   "rule_version": 1,
+   "comparisons": {
+    "circular_policy": {
+     "result": "different",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "different",
+     "reason": null
+    },
+    "policy_rule": {
+     "result": "same",
+     "reason": null
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": [
+    "RUN-006-C4",
+    "RUN-006-C5"
+   ]
+  },
+  {
+   "id": "RUN-006-O5",
+   "title": "Delay at another bank",
+   "requirement": "Pay first even when another bank caused the delay",
+   "clause": "6",
+   "page": 4,
+   "quote": "the bank of the customer shall first pay the compensation and may recover it later",
+   "char_start": 75,
+   "char_end": 157,
+   "quote_boxes": [
+    {
+     "x": 0.6639,
+     "y": 0.1402,
+     "w": 0.191,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.7432,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1984,
+     "w": 0.0663,
+     "h": 0.0229
+    }
+   ],
+   "status": "disputed",
+   "result": "different",
+   "values": {
+    "circular": "Pay first, recover later",
+    "policy": "Customer sent to other bank",
+    "rule": null
+   },
+   "policy_clause_id": "POL-COMP:7",
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "different",
+     "reason": null
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "not_a_duty"
+   },
+   "debate": {
+    "advocate": "The paragraph says the bank of the customer \"shall first pay\". The customer must not have to chase another bank.",
+    "challenger": "The other bank caused the delay, and the same sentence says \"may recover\". That suggests the cost is not ours to carry.",
+    "ruling": "applies",
+    "confidence": 0.89,
+    "reason": "\"May\" refers only to recovering the money later. The duty to pay first is clear."
+   },
+   "change_ids": [
+    "RUN-006-C6"
+   ]
+  },
+  {
+   "id": "RUN-006-O6",
+   "title": "Shorter timelines",
+   "requirement": "Banks may choose shorter timelines",
+   "clause": "7",
+   "page": 5,
+   "quote": "Banks may set timelines that are shorter than those in this circular.",
+   "char_start": 21,
+   "char_end": 90,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.1402,
+     "w": 0.7122,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.1693,
+     "w": 0.1106,
+     "h": 0.0229
+    }
+   ],
+   "status": "disputed",
+   "result": "no_duty",
+   "values": {
+    "circular": null,
+    "policy": null,
+    "rule": null
+   },
+   "policy_clause_id": null,
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "not_compared",
+     "reason": "The Adjudicator ruled that this is not a duty"
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "The Adjudicator ruled that this is not a duty"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "The Adjudicator ruled that this is not a duty"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "not_a_duty"
+   },
+   "debate": {
+    "advocate": "A shorter time helps the customer, and the circular invites banks to offer it.",
+    "challenger": "It invites and does not require. Keeping the standard timeline is fully compliant.",
+    "ruling": "does_not_apply",
+    "confidence": 0.95,
+    "reason": "This is a choice for the bank. It is noted, and it is not compared."
+   },
+   "change_ids": []
+  },
+  {
+   "id": "RUN-006-O7",
+   "title": "Display",
+   "requirement": "Show the timelines and compensation at branches and online",
+   "clause": "8",
+   "page": 5,
+   "quote": "The bank shall display these timelines and the compensation payable at its branches and on its website.",
+   "char_start": 102,
+   "char_end": 205,
+   "quote_boxes": [
+    {
+     "x": 0.1328,
+     "y": 0.267,
+     "w": 0.737,
+     "h": 0.0229
+    },
+    {
+     "x": 0.1328,
+     "y": 0.2961,
+     "w": 0.5199,
+     "h": 0.0229
+    }
+   ],
+   "status": "agreed",
+   "result": "gap",
+   "values": {
+    "circular": "Branches and website",
+    "policy": null,
+    "rule": null
+   },
+   "policy_clause_id": null,
+   "rule_id": null,
+   "rule_version": null,
+   "comparisons": {
+    "circular_policy": {
+     "result": "not_compared",
+     "reason": "No policy clause covers this"
+    },
+    "circular_rule": {
+     "result": "not_compared",
+     "reason": "No live rule covers this"
+    },
+    "policy_rule": {
+     "result": "not_compared",
+     "reason": "No policy clause and no live rule cover this"
+    }
+   },
+   "readers": {
+    "extractor": "duty",
+    "verifier": "duty"
+   },
+   "debate": null,
+   "change_ids": []
+  }
+ ],
+ "gaps": [
+  {
+   "obligation_id": "RUN-006-O7",
+   "title": "Display",
+   "requirement": "Show the timelines and compensation at branches and online",
+   "reason": "No policy clause and no live rule cover this duty"
+  }
+ ],
+ "changes": [
+  {
+   "target": "rule",
+   "obligation_id": "RUN-006-O1",
+   "title": "Update live rule: Failed cash withdrawals",
+   "target_id": "RULE-PAY-ATM",
+   "before": "7 days",
+   "after": "5 days",
+   "id": "RUN-006-C1",
+   "run_id": "RUN-006",
+   "reason": "The circular says \"the bank shall return the amount within five days of the transaction\".",
+   "proposed_condition": "cash withdrawal failed AND account was debited THEN return the money within 5 days",
+   "state": "pending"
+  },
+  {
+   "target": "policy",
+   "obligation_id": "RUN-006-O3",
+   "title": "Update policy clause 5: Amount of compensation",
+   "target_id": "POL-COMP:5",
+   "before": "₹50 a day",
+   "after": "₹100 a day",
+   "id": "RUN-006-C2",
+   "run_id": "RUN-006",
+   "reason": "The circular says \"the bank shall pay the customer compensation of ₹100\".",
+   "proposed_condition": null,
+   "state": "pending"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-006-O3",
+   "title": "Update live rule: Amount of compensation",
+   "target_id": "RULE-PAY-AMOUNT",
+   "before": "₹50 a day",
+   "after": "₹100 a day",
+   "id": "RUN-006-C3",
+   "run_id": "RUN-006",
+   "reason": "The circular says \"the bank shall pay the customer compensation of ₹100\".",
+   "proposed_condition": "return is late THEN pay ₹100 for each day, without waiting for a claim",
+   "state": "pending"
+  },
+  {
+   "target": "policy",
+   "obligation_id": "RUN-006-O4",
+   "title": "Update policy clause 6: Payment without a claim",
+   "target_id": "POL-COMP:6",
+   "before": "After a claim",
+   "after": "No claim needed",
+   "id": "RUN-006-C4",
+   "run_id": "RUN-006",
+   "reason": "The circular says \"without waiting for a complaint or a claim\".",
+   "proposed_condition": null,
+   "state": "pending"
+  },
+  {
+   "target": "rule",
+   "obligation_id": "RUN-006-O4",
+   "title": "Update live rule: Payment without a claim",
+   "target_id": "RULE-PAY-AMOUNT",
+   "before": "After a claim",
+   "after": "No claim needed",
+   "id": "RUN-006-C5",
+   "run_id": "RUN-006",
+   "reason": "The circular says \"without waiting for a complaint or a claim\".",
+   "proposed_condition": "return is late THEN pay ₹100 for each day, without waiting for a claim",
+   "state": "pending"
+  },
+  {
+   "target": "policy",
+   "obligation_id": "RUN-006-O5",
+   "title": "Update policy clause 7: Delay at another bank",
+   "target_id": "POL-COMP:7",
+   "before": "Customer sent to other bank",
+   "after": "Pay first, recover later",
+   "id": "RUN-006-C6",
+   "run_id": "RUN-006",
+   "reason": "The circular says \"the bank of the customer shall first pay the compensation and may recover it later\".",
+   "proposed_condition": null,
+   "state": "pending"
+  }
+ ],
+ "counts": {
+  "obligations": 7,
+  "agreed": 5,
+  "disputed": 2,
+  "same": 1,
+  "different": 4,
+  "gaps": 1,
+  "no_duty": 1,
+  "differences": 7,
+  "changes": 6,
+  "pairs": {
+   "circular_policy": {
+    "same": 2,
+    "different": 3,
+    "not_compared": 2
+   },
+   "circular_rule": {
+    "same": 1,
+    "different": 3,
+    "not_compared": 3
+   },
+   "policy_rule": {
+    "same": 3,
+    "different": 1,
+    "not_compared": 3
+   }
+  }
+ },
+ "duration_s": 63,
+ "finished_at": null,
+ "events": [
+  {
+   "at_ms": 0,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "run_started",
+   "status": "started",
+   "message": "Analysis started",
+   "detail": {},
+   "seq": 1
+  },
+  {
+   "at_ms": 700,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "pages_total",
+   "status": "info",
+   "message": "5 pages to read",
+   "detail": {
+    "total": 5
+   },
+   "seq": 2
+  },
+  {
+   "at_ms": 1200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 1: reading the text directly",
+   "detail": {
+    "page": 1,
+    "method": "direct"
+   },
+   "seq": 3
+  },
+  {
+   "at_ms": 1412,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 1 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 0
+   },
+   "seq": 4
+  },
+  {
+   "at_ms": 1625,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 2 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 1
+   },
+   "seq": 5
+  },
+  {
+   "at_ms": 1837,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 3 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 2
+   },
+   "seq": 6
+  },
+  {
+   "at_ms": 2050,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 4 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 3
+   },
+   "seq": 7
+  },
+  {
+   "at_ms": 2262,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 5 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 4
+   },
+   "seq": 8
+  },
+  {
+   "at_ms": 2475,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 6 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 5
+   },
+   "seq": 9
+  },
+  {
+   "at_ms": 2687,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 1: line group 7 of 7 read",
+   "detail": {
+    "page": 1,
+    "paragraph": 6
+   },
+   "seq": 10
+  },
+  {
+   "at_ms": 2900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 1 read directly",
+   "detail": {
+    "page": 1,
+    "confidence": null
+   },
+   "seq": 11
+  },
+  {
+   "at_ms": 3200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 2: reading the text directly",
+   "detail": {
+    "page": 2,
+    "method": "direct"
+   },
+   "seq": 12
+  },
+  {
+   "at_ms": 3766,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 1 of 2 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 0
+   },
+   "seq": 13
+  },
+  {
+   "at_ms": 4333,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 2: line group 2 of 2 read",
+   "detail": {
+    "page": 2,
+    "paragraph": 1
+   },
+   "seq": 14
+  },
+  {
+   "at_ms": 4900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 2 read directly",
+   "detail": {
+    "page": 2,
+    "confidence": null
+   },
+   "seq": 15
+  },
+  {
+   "at_ms": 5200,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 3: scanned, reading with OCR",
+   "detail": {
+    "page": 3,
+    "method": "ocr"
+   },
+   "seq": 16
+  },
+  {
+   "at_ms": 6060,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 1 of 4 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 0
+   },
+   "seq": 17
+  },
+  {
+   "at_ms": 6920,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 2 of 4 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 1
+   },
+   "seq": 18
+  },
+  {
+   "at_ms": 7780,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 3 of 4 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 2
+   },
+   "seq": 19
+  },
+  {
+   "at_ms": 8640,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 3: line group 4 of 4 read",
+   "detail": {
+    "page": 3,
+    "paragraph": 3
+   },
+   "seq": 20
+  },
+  {
+   "at_ms": 9500,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 3 read with OCR, confidence 0.95",
+   "detail": {
+    "page": 3,
+    "confidence": 0.95
+   },
+   "seq": 21
+  },
+  {
+   "at_ms": 9800,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 4: scanned, reading with OCR",
+   "detail": {
+    "page": 4,
+    "method": "ocr"
+   },
+   "seq": 22
+  },
+  {
+   "at_ms": 11233,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 1 of 2 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 0
+   },
+   "seq": 23
+  },
+  {
+   "at_ms": 12666,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 4: line group 2 of 2 read",
+   "detail": {
+    "page": 4,
+    "paragraph": 1
+   },
+   "seq": 24
+  },
+  {
+   "at_ms": 14100,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 4 read with OCR, confidence 0.92",
+   "detail": {
+    "page": 4,
+    "confidence": 0.92
+   },
+   "seq": 25
+  },
+  {
+   "at_ms": 14400,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_started",
+   "status": "started",
+   "message": "Page 5: reading the text directly",
+   "detail": {
+    "page": 5,
+    "method": "direct"
+   },
+   "seq": 26
+  },
+  {
+   "at_ms": 14740,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 1 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 0
+   },
+   "seq": 27
+  },
+  {
+   "at_ms": 15080,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 2 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 1
+   },
+   "seq": 28
+  },
+  {
+   "at_ms": 15420,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 3 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 2
+   },
+   "seq": 29
+  },
+  {
+   "at_ms": 15760,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "text_read",
+   "status": "progress",
+   "message": "Page 5: line group 4 of 4 read",
+   "detail": {
+    "page": 5,
+    "paragraph": 3
+   },
+   "seq": 30
+  },
+  {
+   "at_ms": 16100,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "page_done",
+   "status": "done",
+   "message": "Page 5 read directly",
+   "detail": {
+    "page": 5,
+    "confidence": null
+   },
+   "seq": 31
+  },
+  {
+   "at_ms": 16400,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "clauses_found",
+   "status": "done",
+   "message": "8 clauses found",
+   "detail": {
+    "clauses": 8
+   },
+   "seq": 32
+  },
+  {
+   "at_ms": 16900,
+   "stage": "read",
+   "agent": "reader",
+   "kind": "read_done",
+   "status": "done",
+   "message": "OCR complete",
+   "detail": {
+    "pages": 5,
+    "clauses": 8
+   },
+   "seq": 33
+  },
+  {
+   "at_ms": 18300,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Extractor started",
+   "detail": {},
+   "seq": 34
+  },
+  {
+   "at_ms": 18300,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Verifier started. It does not see the answer of the Extractor.",
+   "detail": {},
+   "seq": 35
+  },
+  {
+   "at_ms": 19600,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Failed cash withdrawals (clause 2)",
+   "detail": {
+    "obligation": "RUN-006-O1"
+   },
+   "seq": 36
+  },
+  {
+   "at_ms": 20250,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Failed cash withdrawals (clause 2)",
+   "detail": {
+    "obligation": "RUN-006-O1"
+   },
+   "seq": 37
+  },
+  {
+   "at_ms": 20900,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Failed instant transfers (clause 3)",
+   "detail": {
+    "obligation": "RUN-006-O2"
+   },
+   "seq": 38
+  },
+  {
+   "at_ms": 21700,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Failed instant transfers (clause 3)",
+   "detail": {
+    "obligation": "RUN-006-O2"
+   },
+   "seq": 39
+  },
+  {
+   "at_ms": 22200,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Amount of compensation (clause 4)",
+   "detail": {
+    "obligation": "RUN-006-O3"
+   },
+   "seq": 40
+  },
+  {
+   "at_ms": 23150,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Amount of compensation (clause 4)",
+   "detail": {
+    "obligation": "RUN-006-O3"
+   },
+   "seq": 41
+  },
+  {
+   "at_ms": 23500,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Payment without a claim (clause 5)",
+   "detail": {
+    "obligation": "RUN-006-O4"
+   },
+   "seq": 42
+  },
+  {
+   "at_ms": 24600,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Payment without a claim (clause 5)",
+   "detail": {
+    "obligation": "RUN-006-O4"
+   },
+   "seq": 43
+  },
+  {
+   "at_ms": 24800,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Delay at another bank (clause 6)",
+   "detail": {
+    "obligation": "RUN-006-O5"
+   },
+   "seq": 44
+  },
+  {
+   "at_ms": 26050,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Delay at another bank (clause 6)",
+   "detail": {
+    "obligation": "RUN-006-O5"
+   },
+   "seq": 45
+  },
+  {
+   "at_ms": 26100,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Shorter timelines (clause 7)",
+   "detail": {
+    "obligation": "RUN-006-O6"
+   },
+   "seq": 46
+  },
+  {
+   "at_ms": 27400,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Display (clause 8)",
+   "detail": {
+    "obligation": "RUN-006-O7"
+   },
+   "seq": 47
+  },
+  {
+   "at_ms": 27500,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Shorter timelines (clause 7)",
+   "detail": {
+    "obligation": "RUN-006-O6"
+   },
+   "seq": 48
+  },
+  {
+   "at_ms": 27900,
+   "stage": "readers",
+   "agent": "A1",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Extractor finished with 7 items",
+   "detail": {
+    "count": 7
+   },
+   "seq": 49
+  },
+  {
+   "at_ms": 28950,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "obligation_found",
+   "status": "progress",
+   "message": "Found: Display (clause 8)",
+   "detail": {
+    "obligation": "RUN-006-O7"
+   },
+   "seq": 50
+  },
+  {
+   "at_ms": 29450,
+   "stage": "readers",
+   "agent": "A2",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Verifier finished with 7 items",
+   "detail": {
+    "count": 7
+   },
+   "seq": 51
+  },
+  {
+   "at_ms": 30250,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Checking every quote against the page",
+   "detail": {},
+   "seq": 52
+  },
+  {
+   "at_ms": 30630,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 1: Failed cash withdrawals",
+   "detail": {
+    "obligation": "RUN-006-O1"
+   },
+   "seq": 53
+  },
+  {
+   "at_ms": 31010,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 2: Failed instant transfers",
+   "detail": {
+    "obligation": "RUN-006-O2"
+   },
+   "seq": 54
+  },
+  {
+   "at_ms": 31390,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 3: Amount of compensation",
+   "detail": {
+    "obligation": "RUN-006-O3"
+   },
+   "seq": 55
+  },
+  {
+   "at_ms": 31770,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 3: Payment without a claim",
+   "detail": {
+    "obligation": "RUN-006-O4"
+   },
+   "seq": 56
+  },
+  {
+   "at_ms": 32150,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 4: Delay at another bank",
+   "detail": {
+    "obligation": "RUN-006-O5"
+   },
+   "seq": 57
+  },
+  {
+   "at_ms": 32530,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 5: Shorter timelines",
+   "detail": {
+    "obligation": "RUN-006-O6"
+   },
+   "seq": 58
+  },
+  {
+   "at_ms": 32910,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "quote_checked",
+   "status": "done",
+   "message": "Quote found on page 5: Display",
+   "detail": {
+    "obligation": "RUN-006-O7"
+   },
+   "seq": 59
+  },
+  {
+   "at_ms": 33610,
+   "stage": "checks",
+   "agent": "C",
+   "kind": "readers_compared",
+   "status": "done",
+   "message": "5 agreed, 2 disputed",
+   "detail": {
+    "agreed": 5,
+    "disputed": 2
+   },
+   "seq": 60
+  },
+  {
+   "at_ms": 34710,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Advocate started",
+   "detail": {},
+   "seq": 61
+  },
+  {
+   "at_ms": 35010,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Arguing that it applies: Delay at another bank",
+   "detail": {
+    "obligation": "RUN-006-O5"
+   },
+   "seq": 62
+  },
+  {
+   "at_ms": 36810,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Arguing that it applies: Shorter timelines",
+   "detail": {
+    "obligation": "RUN-006-O6"
+   },
+   "seq": 63
+  },
+  {
+   "at_ms": 38910,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Argument ready: Delay at another bank",
+   "detail": {
+    "obligation": "RUN-006-O5"
+   },
+   "seq": 64
+  },
+  {
+   "at_ms": 39010,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Challenger started",
+   "detail": {},
+   "seq": 65
+  },
+  {
+   "at_ms": 39110,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Answering the Advocate: Delay at another bank",
+   "detail": {
+    "obligation": "RUN-006-O5"
+   },
+   "seq": 66
+  },
+  {
+   "at_ms": 40710,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Argument ready: Shorter timelines",
+   "detail": {
+    "obligation": "RUN-006-O6"
+   },
+   "seq": 67
+  },
+  {
+   "at_ms": 40760,
+   "stage": "argument",
+   "agent": "A3",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Advocate finished",
+   "detail": {
+    "count": 2
+   },
+   "seq": 68
+  },
+  {
+   "at_ms": 40910,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_started",
+   "status": "started",
+   "message": "Answering the Advocate: Shorter timelines",
+   "detail": {
+    "obligation": "RUN-006-O6"
+   },
+   "seq": 69
+  },
+  {
+   "at_ms": 43010,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Reply ready: Delay at another bank",
+   "detail": {
+    "obligation": "RUN-006-O5"
+   },
+   "seq": 70
+  },
+  {
+   "at_ms": 43060,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Adjudicator started",
+   "detail": {},
+   "seq": 71
+  },
+  {
+   "at_ms": 44810,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "argument_done",
+   "status": "done",
+   "message": "Reply ready: Shorter timelines",
+   "detail": {
+    "obligation": "RUN-006-O6"
+   },
+   "seq": 72
+  },
+  {
+   "at_ms": 44860,
+   "stage": "argument",
+   "agent": "A4",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Challenger finished",
+   "detail": {
+    "count": 2
+   },
+   "seq": 73
+  },
+  {
+   "at_ms": 44910,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "ruling",
+   "status": "done",
+   "message": "Ruling: applies (Delay at another bank)",
+   "detail": {
+    "obligation": "RUN-006-O5"
+   },
+   "seq": 74
+  },
+  {
+   "at_ms": 46710,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "ruling",
+   "status": "done",
+   "message": "Ruling: does not apply (Shorter timelines)",
+   "detail": {
+    "obligation": "RUN-006-O6"
+   },
+   "seq": 75
+  },
+  {
+   "at_ms": 46810,
+   "stage": "argument",
+   "agent": "A5",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "Adjudicator finished",
+   "detail": {
+    "count": 2
+   },
+   "seq": 76
+  },
+  {
+   "at_ms": 48010,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Comparing circular, policy and live rule",
+   "detail": {},
+   "seq": 77
+  },
+  {
+   "at_ms": 48340,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Failed cash withdrawals, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-006-O1",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 78
+  },
+  {
+   "at_ms": 48670,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Failed cash withdrawals, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-006-O1",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 79
+  },
+  {
+   "at_ms": 49000,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Failed cash withdrawals, policy and live rule: different",
+   "detail": {
+    "obligation": "RUN-006-O1",
+    "pair": "policy_rule",
+    "result": "different"
+   },
+   "seq": 80
+  },
+  {
+   "at_ms": 49330,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Failed instant transfers, circular and policy: same",
+   "detail": {
+    "obligation": "RUN-006-O2",
+    "pair": "circular_policy",
+    "result": "same"
+   },
+   "seq": 81
+  },
+  {
+   "at_ms": 49660,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Failed instant transfers, circular and live rule: same",
+   "detail": {
+    "obligation": "RUN-006-O2",
+    "pair": "circular_rule",
+    "result": "same"
+   },
+   "seq": 82
+  },
+  {
+   "at_ms": 49990,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Failed instant transfers, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-006-O2",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 83
+  },
+  {
+   "at_ms": 50320,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Amount of compensation, circular and policy: different",
+   "detail": {
+    "obligation": "RUN-006-O3",
+    "pair": "circular_policy",
+    "result": "different"
+   },
+   "seq": 84
+  },
+  {
+   "at_ms": 50650,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Amount of compensation, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-006-O3",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 85
+  },
+  {
+   "at_ms": 50980,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Amount of compensation, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-006-O3",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 86
+  },
+  {
+   "at_ms": 51310,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Payment without a claim, circular and policy: different",
+   "detail": {
+    "obligation": "RUN-006-O4",
+    "pair": "circular_policy",
+    "result": "different"
+   },
+   "seq": 87
+  },
+  {
+   "at_ms": 51640,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Payment without a claim, circular and live rule: different",
+   "detail": {
+    "obligation": "RUN-006-O4",
+    "pair": "circular_rule",
+    "result": "different"
+   },
+   "seq": 88
+  },
+  {
+   "at_ms": 51970,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Payment without a claim, policy and live rule: same",
+   "detail": {
+    "obligation": "RUN-006-O4",
+    "pair": "policy_rule",
+    "result": "same"
+   },
+   "seq": 89
+  },
+  {
+   "at_ms": 52300,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "compared",
+   "status": "done",
+   "message": "Delay at another bank, circular and policy: different",
+   "detail": {
+    "obligation": "RUN-006-O5",
+    "pair": "circular_policy",
+    "result": "different"
+   },
+   "seq": 90
+  },
+  {
+   "at_ms": 52630,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Delay at another bank, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-006-O5",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 91
+  },
+  {
+   "at_ms": 52960,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Delay at another bank, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-006-O5",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 92
+  },
+  {
+   "at_ms": 53290,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Shorter timelines, circular and policy: not compared",
+   "detail": {
+    "obligation": "RUN-006-O6",
+    "pair": "circular_policy",
+    "result": "not_compared"
+   },
+   "seq": 93
+  },
+  {
+   "at_ms": 53620,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Shorter timelines, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-006-O6",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 94
+  },
+  {
+   "at_ms": 53950,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Shorter timelines, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-006-O6",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 95
+  },
+  {
+   "at_ms": 54280,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Display, circular and policy: not compared",
+   "detail": {
+    "obligation": "RUN-006-O7",
+    "pair": "circular_policy",
+    "result": "not_compared"
+   },
+   "seq": 96
+  },
+  {
+   "at_ms": 54610,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Display, circular and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-006-O7",
+    "pair": "circular_rule",
+    "result": "not_compared"
+   },
+   "seq": 97
+  },
+  {
+   "at_ms": 54940,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "not_compared",
+   "status": "info",
+   "message": "Display, policy and live rule: not compared",
+   "detail": {
+    "obligation": "RUN-006-O7",
+    "pair": "policy_rule",
+    "result": "not_compared"
+   },
+   "seq": 98
+  },
+  {
+   "at_ms": 55440,
+   "stage": "compare",
+   "agent": "C5",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "7 differences found",
+   "detail": {
+    "count": 7
+   },
+   "seq": 99
+  },
+  {
+   "at_ms": 56440,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_started",
+   "status": "started",
+   "message": "Gap Analyst started",
+   "detail": {},
+   "seq": 100
+  },
+  {
+   "at_ms": 57140,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "gap_found",
+   "status": "warning",
+   "message": "Gap: Display has no policy and no rule",
+   "detail": {
+    "obligation": "RUN-006-O7"
+   },
+   "seq": 101
+  },
+  {
+   "at_ms": 57840,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Failed cash withdrawals",
+   "detail": {
+    "change": "RUN-006-C1"
+   },
+   "seq": 102
+  },
+  {
+   "at_ms": 58540,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update policy clause 5: Amount of compensation",
+   "detail": {
+    "change": "RUN-006-C2"
+   },
+   "seq": 103
+  },
+  {
+   "at_ms": 59240,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Amount of compensation",
+   "detail": {
+    "change": "RUN-006-C3"
+   },
+   "seq": 104
+  },
+  {
+   "at_ms": 59940,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update policy clause 6: Payment without a claim",
+   "detail": {
+    "change": "RUN-006-C4"
+   },
+   "seq": 105
+  },
+  {
+   "at_ms": 60640,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update live rule: Payment without a claim",
+   "detail": {
+    "change": "RUN-006-C5"
+   },
+   "seq": 106
+  },
+  {
+   "at_ms": 61340,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "change_suggested",
+   "status": "progress",
+   "message": "Update policy clause 7: Delay at another bank",
+   "detail": {
+    "change": "RUN-006-C6"
+   },
+   "seq": 107
+  },
+  {
+   "at_ms": 61940,
+   "stage": "changes",
+   "agent": "A6",
+   "kind": "agent_done",
+   "status": "done",
+   "message": "6 changes suggested, 1 gaps noted",
+   "detail": {
+    "changes": 6,
+    "gaps": 1
+   },
+   "seq": 108
+  },
+  {
+   "at_ms": 62740,
+   "stage": "done",
+   "agent": "C6",
+   "kind": "run_done",
+   "status": "done",
+   "message": "Analysis complete. The record is sealed.",
+   "detail": {},
+   "seq": 109
+  }
+ ]
+}

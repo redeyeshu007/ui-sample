@@ -1,0 +1,76 @@
+/* The only file that writes a colour value. Black, white and greys, with green and red kept for small status marks. */
+:root {
+  --canvas: #f6f6f2;
+  --canvas-dashboard: #efefed;
+  --mesh-a: #e1e1de;
+  --mesh-b: #f9f9f7;
+  --mesh-c: #e6e6e3;
+  --surface: #fcfcfb;
+  --ink: #121212;
+  --soft-on-light: #4f4f4c;
+  --quiet-on-light: #5c5c59;
+  --ink-soft: var(--soft-on-light);
+  --ink-quiet: var(--quiet-on-light);
+  --on-ink: #f6f6f4;
+  --white: #ffffff;
+
+  --fill-strong: #121212;
+  --fill-strong-hover: #343432;
+  --fill-light: #fcfcfb;
+  --fill-soft: #e8e8e5;
+  --fill-mid: #8e8e89;
+
+  --step-0: #e8e8e5;
+  --step-1: #d0d0cc;
+  --step-2: #a6a6a1;
+  --step-3: #696965;
+  --step-4: #121212;
+
+  --status-good: #0b7a43;
+  --status-bad: #c0182b;
+  --status-good-on-dark: #2bff88;
+  --status-bad-on-dark: #ff6b78;
+  --good: var(--status-good);
+  --bad: var(--status-bad);
+
+  --glass: rgba(255, 255, 255, 0.64);
+  --glass-2: rgba(255, 255, 255, 0.78);
+  --glass-3: rgba(255, 255, 255, 0.94);
+  --rim: rgba(255, 255, 255, 0.92);
+  --well: rgba(17, 17, 17, 0.055);
+  --line: rgba(17, 17, 17, 0.09);
+  --line-2: rgba(17, 17, 17, 0.2);
+  --hatch: rgba(0, 0, 0, 0.14);
+  --hatch-bg: rgba(0, 0, 0, 0.025);
+  --scrim: rgba(14, 14, 14, 0.3);
+  --scan: rgba(18, 18, 18, 0.16);
+  --on-dark-soft: rgba(255, 255, 255, 0.74);
+  --on-dark-line: rgba(255, 255, 255, 0.18);
+  --on-dark-fill: rgba(255, 255, 255, 0.14);
+  --frost: rgba(252, 252, 251, 0.96);
+  --grain-a: #ffffff;
+  --grain-b: #8a8a86;
+  --grain-c: #4a4a47;
+
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 22px 44px -30px rgba(0, 0, 0, 0.22);
+  --shadow-lift: 0 1px 2px rgba(0, 0, 0, 0.05), 0 14px 30px -16px rgba(0, 0, 0, 0.26);
+  --shadow-pop: 0 24px 60px -18px rgba(0, 0, 0, 0.32), 0 2px 6px rgba(0, 0, 0, 0.08);
+
+  --expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@theme inline {
+  --color-background: var(--canvas);
+  --color-foreground: var(--ink);
+  --color-muted: var(--well);
+  --color-muted-foreground: var(--ink-quiet);
+  --color-border: var(--line);
+  --color-card: var(--surface);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-soft: var(--ink-soft);
+  --color-quiet: var(--ink-quiet);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --font-sans: "Urbanist Variable", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+}

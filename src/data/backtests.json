@@ -1,0 +1,44 @@
+[
+ {
+  "rule_id": "RULE-KYC-RESTRICT",
+  "past_decisions": 2800,
+  "would_change": 455,
+  "errors": 0
+ },
+ {
+  "rule_id": "RULE-DL-COOLING",
+  "past_decisions": 1650,
+  "would_change": 121,
+  "errors": 0
+ },
+ {
+  "rule_id": "RULE-DL-LIMIT",
+  "past_decisions": 980,
+  "would_change": 212,
+  "errors": 0
+ },
+ {
+  "rule_id": "RULE-DL-COMPLAINT",
+  "past_decisions": 740,
+  "would_change": 163,
+  "errors": 0
+ },
+ {
+  "rule_id": "RULE-PAY-ATM",
+  "past_decisions": 3100,
+  "would_change": 274,
+  "errors": 0
+ },
+ {
+  "rule_id": "RULE-PAY-AMOUNT",
+  "past_decisions": 3100,
+  "would_change": 390,
+  "errors": 0
+ },
+ {
+  "rule_id": "RULE-KYC-NOTICE",
+  "past_decisions": 7400,
+  "would_change": 7400,
+  "errors": 0
+ }
+]
